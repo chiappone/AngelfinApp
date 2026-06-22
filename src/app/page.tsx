@@ -259,6 +259,22 @@ export default function Home() {
     } catch { /* noop */ }
   }
 
+  const deployFilter = async (filterId: string) => {
+    try {
+      const res = await fetch(`/api/filters/${filterId}/deploy`, { method: 'POST' })
+      if (res.ok) {
+        const data = await res.json()
+        alert(`Deployed to Jellyfin! (${data.entries} entries written)`) // TODO: replace with toast
+      } else {
+        const data = await res.json()
+        alert(`Deploy failed: ${data.error}`)
+      }
+    } catch (err) {
+      console.error('Deploy error:', err)
+      alert('Deploy failed: network error')
+    }
+  }
+
   const deleteFilter = async (filterId: string) => {
     try {
       const res = await fetch(`/api/filters/${filterId}`, { method: 'DELETE' })
@@ -494,6 +510,7 @@ export default function Home() {
               viewerFilter={viewerFilter}
               onBack={goBack}
               onDeleteFilter={deleteFilter}
+              onDeployFilter={deployFilter}
               onDeleteMovie={deleteMovie}
               onDownload={downloadFilter}
               onViewFilter={setViewerFilter}
@@ -915,6 +932,7 @@ function MovieDetailPage({
   viewerFilter,
   onBack,
   onDeleteFilter,
+  onDeployFilter,
   onDeleteMovie,
   onDownload,
   onViewFilter,
@@ -926,6 +944,7 @@ function MovieDetailPage({
   viewerFilter: FilterRecord | null
   onBack: () => void
   onDeleteFilter: (id: string) => void
+  onDeployFilter: (id: string) => void
   onDeleteMovie: () => void
   onDownload: (id: string) => void
   onViewFilter: (f: FilterRecord) => void
@@ -1038,6 +1057,7 @@ function MovieDetailPage({
               onDownload={() => onDownload(filter.id)}
               onView={() => onViewFilter(filter)}
               onEdit={() => onEdit(filter)}
+              onDeploy={() => onDeployFilter(filter.id)}
               onDelete={() => onDeleteFilter(filter.id)}
             />
           ))}
@@ -1054,12 +1074,14 @@ function FilterCard({
   onDownload,
   onView,
   onEdit,
+  onDeploy,
   onDelete,
 }: {
   filter: FilterRecord
   onDownload: () => void
   onView: () => void
   onEdit: () => void
+  onDeploy: () => void
   onDelete: () => void
 }) {
   let entryCount = 0
@@ -1101,6 +1123,14 @@ function FilterCard({
                 </Button>
               </TooltipTrigger>
               <TooltipContent>View</TooltipContent>
+            </Tooltip>
+            <Tooltip>
+              <TooltipTrigger asChild>
+                <Button variant="ghost" size="icon" onClick={onDeploy}>
+                  <Upload className="h-4 w-4" />
+                </Button>
+              </TooltipTrigger>
+              <TooltipContent>Deploy to Jellyfin</TooltipContent>
             </Tooltip>
             <Tooltip>
               <TooltipTrigger asChild>

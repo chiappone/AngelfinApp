@@ -35,3 +35,8 @@ next-env.d.ts
 # Logs
 *.log
 dev.log
+.env.local
+node_modules
+.next
+*.db
+package-lock.json

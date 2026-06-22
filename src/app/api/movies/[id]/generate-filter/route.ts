@@ -5,6 +5,7 @@ import { db } from '@/lib/db'
 import { parseSubtitles } from '@/lib/subtitle-parser'
 import { classifyWordlist } from '@/lib/classifiers/wordlist'
 import { classifyLLM } from '@/lib/classifiers/llm'
+import { getSubtitlesFromSubtitlecat } from '@/lib/subtitlecat'
 import type { FilterEntry } from '@/lib/classifiers/wordlist'
 
 async function fetchJellyfin(baseUrl: string, apiKey: string, path: string) {
@@ -130,9 +131,15 @@ export async function POST(
     subText = await getSubtitlesFromJellyfin(jellyfinBaseUrl, jellyfinApiKey, movie.title) || undefined
   }
 
+  // Fallback: try subtitlecat.com if Jellyfin had no subs
+  if (!subText) {
+    console.error(`[gen-filter] No Jellyfin subtitles for "${movie.title}", trying subtitlecat.com`)
+    subText = await getSubtitlesFromSubtitlecat(movie.title) || undefined
+  }
+
   if (!subText) {
     return NextResponse.json(
-      { error: 'No subtitles available. Please configure Jellyfin in Settings or upload a subtitle file.' },
+      { error: 'No subtitles available. Checked Jellyfin and subtitlecat.com. Please upload a subtitle file manually.' },
       { status: 400 }
     )
   }

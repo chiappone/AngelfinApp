@@ -1,0 +1,18 @@
+services:
+  angelfin:
+    build: .
+    container_name: angelfin
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.local
+    volumes:
+      - angelfin-data:/app/prisma
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOSTNAME=0.0.0.0
+
+volumes:
+  angelfin-data:
