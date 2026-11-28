@@ -55,6 +55,9 @@ model Settings {
   openaiApiKey  String?
   openaiBaseUrl String?  @default("https://api.openai.com/v1")
   openaiModel   String?  @default("gpt-4o-mini")
+  openaiModelAuto Boolean @default(false) // auto-detect model from the endpoint's /v1/models
+
+  muteLeadMs    Int?     @default(800) // mute fires this many ms before segment start (client position-report lag)
 
   updatedAt DateTime @updatedAt
 }

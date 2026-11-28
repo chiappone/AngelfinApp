@@ -1,12 +1,16 @@
 import type { SubtitleCue } from '../subtitle-parser'
 import type { FilterEntry } from './wordlist'
+import { resolveAction } from '../filter-actions'
 
 const LLM_SYSTEM = `You classify subtitle cues for a family content filter.
 For each cue that contains objectionable content, output an object. Rules:
-- Spoken profanity/blasphemy/slurs -> action "skip", category "language".
+- Spoken profanity/blasphemy/slurs -> action "mute" (keep the video, mute the words),
+  category "language".
 - A sound cue like [gunshots], [screaming], [moaning], or dialogue that clearly
   indicates on-screen violence or sexual activity -> action "skip" and set "review": true
   (timing is approximate; a human should confirm).
+- The action is always "mute" or "skip": mute for spoken words only, skip for
+  visual events or whole scenes.
 - Categories: language, sexNudity, violence, substances, misc.
 - severity is 1 (mild) to 5 (severe).
 - "label" is the trigger word or a 3-5 word scene description.
@@ -135,7 +139,7 @@ export async function classifyLLM(
           id: `llm-${n.toString().padStart(4, '0')}`,
           startMs: Math.max(0, cue.start),
           endMs: cue.end,
-          action: 'skip',
+          action: resolveAction(f.category || 'misc', f.action),
           category: f.category || 'misc',
           subcategory: f.subcategory || '',
           severity: Math.min(5, Math.max(1, Math.round(f.severity || 3))),

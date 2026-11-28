@@ -24,6 +24,8 @@ interface SettingsData {
   openaiApiKey: string | null
   openaiBaseUrl: string | null
   openaiModel: string | null
+  openaiModelAuto: boolean
+  muteLeadMs: number | null
   updatedAt: string
 }
 
@@ -33,6 +35,8 @@ const DEFAULTS: Omit<SettingsData, 'id' | 'userId' | 'updatedAt'> = {
   openaiApiKey: '',
   openaiBaseUrl: 'https://api.openai.com/v1',
   openaiModel: 'gpt-4o-mini',
+  openaiModelAuto: false,
+  muteLeadMs: 800,
 }
 
 export default function SettingsPage() {
@@ -50,6 +54,11 @@ export default function SettingsPage() {
   const [openaiApiKey, setOpenaiApiKey] = useState('')
   const [openaiBaseUrl, setOpenaiBaseUrl] = useState(DEFAULTS.openaiBaseUrl)
   const [openaiModel, setOpenaiModel] = useState(DEFAULTS.openaiModel)
+  const [openaiModelAuto, setOpenaiModelAuto] = useState(DEFAULTS.openaiModelAuto)
+  const [detectedModels, setDetectedModels] = useState<string[]>([])
+  const [detecting, setDetecting] = useState(false)
+  const [detectError, setDetectError] = useState<string | null>(null)
+  const [muteLeadMs, setMuteLeadMs] = useState(String(DEFAULTS.muteLeadMs))
 
   useEffect(() => {
     if (status === 'loading') return
@@ -70,6 +79,8 @@ export default function SettingsPage() {
         setOpenaiApiKey(data.openaiApiKey || '')
         setOpenaiBaseUrl(data.openaiBaseUrl || DEFAULTS.openaiBaseUrl)
         setOpenaiModel(data.openaiModel || DEFAULTS.openaiModel)
+        setOpenaiModelAuto(data.openaiModelAuto ?? DEFAULTS.openaiModelAuto)
+        setMuteLeadMs(String(data.muteLeadMs ?? DEFAULTS.muteLeadMs))
       }
     } catch (err) {
       console.error('Failed to load settings:', err)
@@ -81,14 +92,16 @@ export default function SettingsPage() {
   const saveSettings = async (section: 'jellyfin' | 'ai') => {
     setSaving(true)
     try {
-      const body: Record<string, string> = {}
+      const body: Record<string, string | number | boolean | null> = {}
       if (section === 'jellyfin') {
-        body.jellyfinBaseUrl = jellyfinBaseUrl
-        body.jellyfinApiKey = jellyfinApiKey
+        body.jellyfinBaseUrl = jellyfinBaseUrl || null
+        body.jellyfinApiKey = jellyfinApiKey || null
+        body.muteLeadMs = parseInt(muteLeadMs, 10) || 0
       } else {
-        body.openaiApiKey = openaiApiKey
-        body.openaiBaseUrl = openaiBaseUrl
-        body.openaiModel = openaiModel
+        body.openaiApiKey = openaiApiKey || null
+        body.openaiBaseUrl = openaiBaseUrl || null
+        body.openaiModel = openaiModel || null
+        body.openaiModelAuto = openaiModelAuto
       }
 
       const res = await fetch('/api/settings', {
@@ -108,6 +121,33 @@ export default function SettingsPage() {
       setSaving(false)
     }
   }
+
+  const detectModels = useCallback(async () => {
+    setDetecting(true)
+    setDetectError(null)
+    try {
+      const res = await fetch('/api/settings/models', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ baseUrl: openaiBaseUrl, apiKey: openaiApiKey || undefined }),
+      })
+      const data = await res.json()
+      if (res.ok && Array.isArray(data.models) && data.models.length > 0) {
+        setDetectedModels(data.models.map((m: { id: string }) => m.id))
+        if (!openaiModel || !data.models.some((m: { id: string }) => m.id === openaiModel)) {
+          setOpenaiModel(data.models[0].id)
+        }
+      } else {
+        setDetectedModels([])
+        setDetectError(data.error || 'No models found at this endpoint.')
+      }
+    } catch {
+      setDetectedModels([])
+      setDetectError('Network error while querying endpoint.')
+    } finally {
+      setDetecting(false)
+    }
+  }, [openaiBaseUrl, openaiApiKey, openaiModel])
 
   const testJellyfin = useCallback(async () => {
     setTesting(true)
@@ -146,14 +186,12 @@ export default function SettingsPage() {
                 <ArrowLeft className="h-4 w-4" />
               </Button>
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center">
-                  <SettingsIcon className="h-4 w-4 text-white" />
-                </div>
+                <img src="/logo.jpg" alt="AngelFin" className="w-8 h-8 rounded-lg object-cover" />
                 <span className="font-bold text-lg tracking-tight">Settings</span>
               </div>
             </div>
             <Badge variant="outline" className="text-xs">
-              <Film className="h-3 w-3 mr-1" /> Angelfin
+              <Film className="h-3 w-3 mr-1" /> AngelFin
             </Badge>
           </div>
         </div>
@@ -191,6 +229,23 @@ export default function SettingsPage() {
                 value={jellyfinApiKey}
                 onChange={(e) => setJellyfinApiKey(e.target.value)}
               />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="jf-mute-lead">Mute lead time (ms)</Label>
+              <Input
+                id="jf-mute-lead"
+                type="number"
+                min={0}
+                max={3000}
+                step={100}
+                value={muteLeadMs}
+                onChange={(e) => setMuteLeadMs(e.target.value)}
+              />
+              <p className="text-xs text-muted-foreground">
+                How many milliseconds before a filtered word the mute fires, to compensate for
+                player position-report lag. Raise it if profanity still leaks through; lower it if
+                the start of sentences gets clipped. Default 800.
+              </p>
             </div>
             <div className="flex items-center gap-3">
               <Button
@@ -265,12 +320,51 @@ export default function SettingsPage() {
             </div>
             <div className="space-y-2">
               <Label htmlFor="ai-model">Model</Label>
-              <Input
-                id="ai-model"
-                placeholder="gpt-4o-mini"
-                value={openaiModel}
-                onChange={(e) => setOpenaiModel(e.target.value)}
-              />
+              <div className="flex items-center gap-2 mb-2">
+                <input
+                  id="ai-model-auto"
+                  type="checkbox"
+                  checked={openaiModelAuto}
+                  onChange={(e) => setOpenaiModelAuto(e.target.checked)}
+                  className="h-4 w-4 accent-amber-500"
+                />
+                <Label htmlFor="ai-model-auto" className="font-normal cursor-pointer">
+                  Auto-detect model from endpoint
+                </Label>
+              </div>
+              {openaiModelAuto ? (
+                <div className="space-y-2">
+                  <div className="flex items-center gap-2">
+                    <select
+                      id="ai-model"
+                      className="flex h-9 w-full rounded-md border border-input bg-transparent px-3 py-1 text-sm shadow-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+                      value={openaiModel}
+                      onChange={(e) => setOpenaiModel(e.target.value)}
+                    >
+                      {(detectedModels.length > 0 ? detectedModels : [openaiModel || DEFAULTS.openaiModel]).map((m) => (
+                        <option key={m} value={m}>{m}</option>
+                      ))}
+                    </select>
+                    <Button variant="outline" onClick={detectModels} disabled={detecting}>
+                      {detecting ? <Loader2 className="h-4 w-4 animate-spin" /> : null}
+                      Detect
+                    </Button>
+                  </div>
+                  <p className="text-xs text-muted-foreground">
+                    {detectedModels.length > 0
+                      ? `${detectedModels.length} models found. Saved at generation time, re-detect after changing endpoint.`
+                      : 'Press Detect to list models from the endpoint.'}
+                  </p>
+                  {detectError && <p className="text-xs text-destructive">{detectError}</p>}
+                </div>
+              ) : (
+                <Input
+                  id="ai-model"
+                  placeholder="gpt-4o-mini"
+                  value={openaiModel}
+                  onChange={(e) => setOpenaiModel(e.target.value)}
+                />
+              )}
             </div>
             <Separator />
             <div className="flex justify-end">

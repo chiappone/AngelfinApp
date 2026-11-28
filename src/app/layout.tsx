@@ -16,11 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Angelfin — Content Filter Manager",
-  description: "Manage content filter files for movies and TV shows. Upload, edit, and share Angelfin-compatible filter JSON files.",
-  icons: {
-    icon: "/logo.svg",
-  },
+  title: "AngelFin — Content Filter Manager",
+  description: "Manage content filter files for movies and TV shows. Upload, edit, and share AngelFin-compatible filter JSON files.",
+  icons: { icon: '/logo.jpg' },
 };
 
 export default function RootLayout({
@@ -36,7 +34,7 @@ export default function RootLayout({
         <SessionProvider>
           <ThemeProvider
             attribute="class"
-            defaultTheme="system"
+            defaultTheme="dark"
             enableSystem
             disableTransitionOnChange
           >

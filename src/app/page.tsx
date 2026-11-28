@@ -7,7 +7,7 @@ import {
   ChevronRight, Eye, Moon, Sun, Filter, FileJson,
   CheckCircle2, Clock, Tag, Info, AlertCircle, Shield,
   Film, Tv, Layers, BarChart3, Plus, X, Sparkles, Loader2,
-  LogIn, Settings
+  LogIn, Settings, Library
 } from 'lucide-react'
 import { useSession } from 'next-auth/react'
 import { useRouter } from 'next/navigation'
@@ -122,14 +122,62 @@ function AuthSection() {
   return <LoginButton />
 }
 
+// ─── Sidebar (Seerr-style) ───────────────────────────────────────────────────
+
+function Sidebar({ view, onHome }: { view: 'home' | 'detail'; onHome: () => void }) {
+  const router = useRouter()
+  const items = [
+    { icon: Film, label: 'Discover', active: view === 'home', action: onHome },
+    { icon: Settings, label: 'Settings', active: false, action: () => router.push('/settings') },
+  ]
+  return (
+    <aside className="hidden md:flex fixed left-0 top-0 bottom-0 w-56 z-40 flex-col border-r bg-card/60 backdrop-blur-sm pt-14">
+      <nav className="flex-1 px-3 py-4 space-y-1">
+        <div className="flex items-center gap-2 px-3 pb-4">
+          <img src="/logo.jpg" alt="AngelFin" className="w-8 h-8 rounded-lg object-cover" />
+          <span className="font-bold text-base tracking-tight">Angel<span className="text-primary">Fin</span></span>
+        </div>
+        {items.map(item => (
+          <button
+            key={item.label}
+            onClick={item.action}
+            className={`w-full flex items-center gap-3 rounded-md px-3 py-2.5 text-sm font-medium transition-colors ${
+              item.active
+                ? 'bg-primary/15 text-primary'
+                : 'text-muted-foreground hover:bg-muted hover:text-foreground'
+            }`}
+          >
+            <item.icon className="h-4 w-4" />
+            {item.label}
+          </button>
+        ))}
+      </nav>
+      <div className="px-6 py-4 text-xs text-muted-foreground border-t">
+        <span className="flex items-center gap-1"><Layers className="h-3 w-3" /> Manage. Share. Filter.</span>
+      </div>
+    </aside>
+  )
+}
+
 // ─── Component ────────────────────────────────────────────────────────────────
 
 export default function Home() {
   const router = useRouter()
   const { theme, setTheme } = useTheme()
+  const { status: sessionStatus } = useSession()
   const [mounted, setMounted] = useState(false)
   useEffect(() => setMounted(true), [])
   const [searchQuery, setSearchQuery] = useState('')
+  const [library, setLibrary] = useState<MovieRecord[]>([])
+  const signedIn = sessionStatus === 'authenticated'
+
+  useEffect(() => {
+    if (!signedIn) { setLibrary([]); return }
+    fetch('/api/movies/library')
+      .then(r => r.ok ? r.json() : [])
+      .then(setLibrary)
+      .catch(() => {})
+  }, [signedIn])
   const [searchResults, setSearchResults] = useState<MovieRecord[]>([])
   const [selectedMovie, setSelectedMovie] = useState<MovieRecord | null>(null)
   const [view, setView] = useState<'home' | 'detail'>('home')
@@ -443,9 +491,10 @@ export default function Home() {
   return (
     <TooltipProvider>
       <div className="min-h-screen flex flex-col bg-background">
+        <Sidebar view={view} onHome={goBack} />
         {/* Header */}
-        <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm md:pl-56">
+          <div className="px-4 sm:px-8 lg:px-12">
             <div className="flex items-center justify-between h-14">
               <div className="flex items-center gap-2">
                 {view === 'detail' && (
@@ -454,10 +503,8 @@ export default function Home() {
                   </Button>
                 )}
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center">
-                    <Film className="h-4 w-4 text-white" />
-                  </div>
-                  <span className="font-bold text-lg tracking-tight">Angelfin</span>
+                  <img src="/logo.jpg" alt="AngelFin" className="w-9 h-9 rounded-lg object-cover" />
+                  <span className="font-bold text-lg tracking-tight">Angel<span className="text-primary">Fin</span></span>
                 </div>
               </div>
               {view === 'home' && (
@@ -494,7 +541,8 @@ export default function Home() {
         </header>
 
         {/* Main */}
-        <main className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6">
+        <main className="flex-1 md:pl-56 w-full">
+          <div className="px-4 sm:px-8 lg:px-12 py-6">
           {view === 'home' ? (
             <HomePage
               loading={loading}
@@ -503,6 +551,7 @@ export default function Home() {
               onSearch={searchMovies}
               onSelectMovie={selectMovie}
               onAddMovie={addMovie}
+              library={library}
             />
           ) : selectedMovie ? (
             <MovieDetailPage
@@ -519,6 +568,7 @@ export default function Home() {
               onGenerateOpen={() => setGenerateOpen(true)}
             />
           ) : null}
+          </div>
         </main>
 
         {/* Upload Dialog */}
@@ -633,7 +683,7 @@ export default function Home() {
 
         {/* Filter Viewer Dialog */}
         <Dialog open={!!viewerFilter} onOpenChange={(open) => { if (!open) setViewerFilter(null) }}>
-          <DialogContent className="max-w-3xl max-h-[85vh]">
+          <DialogContent className="max-w-5xl w-[95vw] max-h-[92vh]">
             <DialogHeader>
               <DialogTitle className="flex items-center gap-2"><Eye className="h-5 w-5" /> {viewerFilter?.label}</DialogTitle>
               <DialogDescription>{viewerFilter?.description || 'Filter preview'}</DialogDescription>
@@ -761,7 +811,7 @@ export default function Home() {
 
         {/* Footer */}
         <footer className="border-t py-4 mt-auto">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between text-xs text-muted-foreground">
+          <div className="px-4 sm:px-8 lg:px-12 flex items-center justify-between text-xs text-muted-foreground">
             <span>Angelfin Content Filter Manager</span>
             <span className="flex items-center gap-1">
               <Layers className="h-3 w-3" /> Manage. Share. Filter.
@@ -782,6 +832,7 @@ function HomePage({
   onSearch,
   onSelectMovie,
   onAddMovie,
+  library,
 }: {
   loading: boolean
   searchResults: MovieRecord[]
@@ -789,21 +840,34 @@ function HomePage({
   onSearch: () => void
   onSelectMovie: (m: MovieRecord) => void
   onAddMovie: (m: MovieRecord) => void
+  library: MovieRecord[]
 }) {
   return (
     <div>
-      {/* Hero */}
+      {/* Hero — compact now that sidebar anchors navigation */}
       {!searchQuery && (
-        <div className="text-center py-16">
-          <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center mx-auto mb-4 shadow-lg">
-            <Film className="h-8 w-8 text-white" />
-          </div>
-          <h1 className="text-3xl font-bold tracking-tight mb-2">Angelfin</h1>
-          <p className="text-muted-foreground max-w-md mx-auto">
-            Manage content filter files for your movies and TV shows.
-            Search, upload, and share Angelfin-compatible filters.
+        <div className="mb-8">
+          <h1 className="text-3xl font-bold tracking-tight">Discover</h1>
+          <p className="text-muted-foreground mt-1">
+            Search movies, manage content filters, and deploy them to Jellyfin.
           </p>
         </div>
+      )}
+
+      {/* Library — horizontal poster row, Seerr-style */}
+      {!searchQuery && library.length > 0 && (
+        <section className="mb-10">
+          <div className="flex items-center gap-2 mb-4">
+            <Library className="h-5 w-5 text-muted-foreground" />
+            <h2 className="text-lg font-semibold">Your Filtered Media</h2>
+            <Badge variant="secondary" className="text-xs">{library.length}</Badge>
+          </div>
+          <div className="flex gap-4 overflow-x-auto pb-3 -mx-1 px-1 snap-x">
+            {library.map((movie) => (
+              <PosterCard key={movie.id} movie={movie} onSelect={() => onSelectMovie(movie)} />
+            ))}
+          </div>
+        </section>
       )}
 
       {/* Results */}
@@ -848,14 +912,75 @@ function HomePage({
               </CardContent>
             </Card>
           ) : (
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="flex flex-wrap gap-4">
               {searchResults.map((movie) => (
-                <MovieCard key={movie.tmdbId || movie.id} movie={movie} onSelect={() => onSelectMovie(movie)} onAdd={movie._source === 'tmdb' ? () => onAddMovie(movie) : undefined} />
+                <PosterCard key={movie.tmdbId || movie.id} movie={movie} onSelect={() => onSelectMovie(movie)} onAdd={movie._source === 'tmdb' ? () => onAddMovie(movie) : undefined} />
               ))}
             </div>
           )}
         </div>
       )}
+    </div>
+  )
+}
+
+// ─── Poster Card (Seerr-style vertical poster with hover overlay) ───────────
+
+function PosterCard({ movie, onSelect, onAdd }: { movie: MovieRecord; onSelect: () => void; onAdd?: () => void }) {
+  const poster = posterUrl(movie.posterPath)
+  const filterCount = movie.filters?.length ?? 0
+  const [adding, setAdding] = useState(false)
+  const handleAdd = async (e: React.MouseEvent) => {
+    e.stopPropagation()
+    setAdding(true)
+    await onAdd?.()
+    setAdding(false)
+  }
+  return (
+    <div
+      className="group relative flex-shrink-0 w-[150px] sm:w-[170px] cursor-pointer snap-start"
+      onClick={onSelect}
+    >
+      <div className="relative aspect-[2/3] rounded-lg overflow-hidden bg-muted shadow-md ring-1 ring-border/50 transition-all duration-200 group-hover:ring-2 group-hover:ring-primary group-hover:shadow-xl group-hover:-translate-y-1">
+        {poster ? (
+          <img
+            src={poster}
+            alt={movie.title}
+            className="w-full h-full object-cover"
+            loading="lazy"
+          />
+        ) : (
+          <div className="w-full h-full flex items-center justify-center">
+            {movie.mediaType === 'series' ? <Tv className="h-8 w-8 text-muted-foreground" /> : <Film className="h-8 w-8 text-muted-foreground" />}
+          </div>
+        )}
+        {/* filter count badge */}
+        {filterCount > 0 && (
+          <div className="absolute top-2 left-2 flex items-center gap-1 rounded-md bg-black/70 backdrop-blur px-1.5 py-0.5 text-[11px] font-medium text-white">
+            <Shield className="h-3 w-3 text-green-400" /> {filterCount}
+          </div>
+        )}
+        {/* media type tag */}
+        <div className="absolute top-2 right-2 rounded-md bg-black/70 backdrop-blur px-1.5 py-0.5 text-[10px] font-semibold tracking-wide text-white uppercase">
+          {movie.mediaType === 'series' ? 'Series' : 'Movie'}
+        </div>
+        {/* hover overlay with add button */}
+        {onAdd && (
+          <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+            <Button size="sm" onClick={handleAdd} disabled={adding}>
+              <Plus className="h-3.5 w-3.5 mr-1" />
+              {adding ? 'Adding...' : 'Add to Library'}
+            </Button>
+          </div>
+        )}
+      </div>
+      <div className="mt-2 px-0.5">
+        <h3 className="text-sm font-medium truncate group-hover:text-primary transition-colors">{movie.title}</h3>
+        <p className="text-xs text-muted-foreground">
+          {movie.year || '—'}
+          {filterCount > 0 && ` · ${filterCount} filter${filterCount !== 1 ? 's' : ''}`}
+        </p>
+      </div>
     </div>
   )
 }
@@ -1201,7 +1326,7 @@ function FilterViewer({ filter }: { filter: FilterRecord }) {
   }
 
   return (
-    <Tabs defaultValue="timeline" className="max-h-[60vh] overflow-y-auto">
+    <Tabs defaultValue="timeline" className="max-h-[72vh] overflow-y-auto">
       <TabsList>
         <TabsTrigger value="timeline">Timeline</TabsTrigger>
         <TabsTrigger value="stats">Stats</TabsTrigger>
@@ -1252,7 +1377,7 @@ function FilterViewer({ filter }: { filter: FilterRecord }) {
             </div>
 
             {/* Entries list */}
-            <ScrollArea className="h-48">
+            <ScrollArea className="h-80">
               <div className="space-y-1">
                 {entries.slice(0, 200).map((e, i) => {
                   const start = parseTime(e.startMs ?? e.start ?? e.start_time) / 1000
@@ -1349,7 +1474,7 @@ function FilterViewer({ filter }: { filter: FilterRecord }) {
       </TabsContent>
 
       <TabsContent value="json" className="mt-4">
-        <pre className="bg-muted rounded-lg p-4 text-sm font-mono overflow-auto max-h-96 text-wrap">
+        <pre className="bg-muted rounded-lg p-4 text-sm font-mono overflow-auto max-h-[55vh] text-wrap">
           {filter.filtersJson}
         </pre>
       </TabsContent>

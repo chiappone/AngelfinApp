@@ -10,10 +10,18 @@ export const authOptions: NextAuthOptions = {
     GitHubProvider({
       clientId: process.env.GITHUB_ID ?? "",
       clientSecret: process.env.GITHUB_SECRET ?? "",
+      issuer: "https://github.com/login/oauth", // must match GitHub's iss claim (openid-client 5.7)
+      authorization: { url: "https://github.com/login/oauth/authorize" },
+      token: "https://github.com/login/oauth/access_token",
+      userinfo: "https://api.github.com/user",
     }),
     GoogleProvider({
       clientId: process.env.GOOGLE_CLIENT_ID ?? "",
       clientSecret: process.env.GOOGLE_CLIENT_SECRET ?? "",
+      issuer: "https://accounts.google.com", // required: openid-client 5.7 rejects undefined issuer
+      authorization: {
+        params: { prompt: "consent", access_type: "offline", response_type: "code" },
+      },
     }),
   ],
   session: {

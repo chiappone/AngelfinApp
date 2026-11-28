@@ -1,4 +1,5 @@
 import type { SubtitleCue } from '../subtitle-parser'
+import { resolveAction } from '../filter-actions'
 
 export interface FilterEntry {
   id: string
@@ -57,7 +58,7 @@ export function classifyWordlist(cues: SubtitleCue[], pad = 120): FilterEntry[] 
           id: `lang-${n.toString().padStart(4, '0')}`,
           startMs: Math.max(0, cue.start - pad),
           endMs: cue.end + pad,
-          action: 'skip',
+          action: resolveAction(cat), // language -> mute
           category: cat,
           subcategory: 'profanity',
           severity: sev,

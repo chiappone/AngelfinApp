@@ -8,6 +8,19 @@ import { classifyLLM } from '@/lib/classifiers/llm'
 import { getSubtitlesFromSubtitlecat } from '@/lib/subtitlecat'
 import type { FilterEntry } from '@/lib/classifiers/wordlist'
 
+async function findJellyfinItemId(baseUrl: string | undefined, apiKey: string | undefined, title: string): Promise<string | null> {
+  if (!baseUrl || !apiKey) return null
+  try {
+    const url = `${baseUrl.replace(/\/+$/, '')}/Items?searchTerm=${encodeURIComponent(title)}&Recursive=true&IncludeItemTypes=Movie&Limit=1`
+    const res = await fetch(url, { headers: { Authorization: `MediaBrowser Token="${apiKey}"` } })
+    if (!res.ok) return null
+    const data = await res.json()
+    return data.Items?.[0]?.Id ?? null
+  } catch {
+    return null
+  }
+}
+
 async function fetchJellyfin(baseUrl: string, apiKey: string, path: string) {
   const url = `${baseUrl.replace(/\/+$/, '')}${path}`
   const res = await fetch(url, {
@@ -115,6 +128,39 @@ export async function POST(
       if (settings.openaiApiKey) openaiApiKey = settings.openaiApiKey
       if (settings.openaiBaseUrl) openaiBaseUrl = settings.openaiBaseUrl
       if (settings.openaiModel) openaiModel = settings.openaiModel
+      if (settings.openaiBaseUrl) openaiBaseUrl = settings.openaiBaseUrl.replace(/\/+$/, '')
+
+      // Auto-detect: pick the first text-capable model from the endpoint.
+      if (settings.openaiModelAuto) {
+        try {
+          const modelsRes = await fetch(`${openaiBaseUrl}/models`, {
+            headers: {
+              Accept: 'application/json',
+              ...(openaiApiKey ? { Authorization: `Bearer ${openaiApiKey}` } : {}),
+            },
+            signal: AbortSignal.timeout(10_000),
+          })
+          if (modelsRes.ok) {
+            const data = await modelsRes.json()
+            const ids: string[] = (Array.isArray(data?.data) ? data.data : [])
+              .map((m: any) => String(m?.id ?? ''))
+              .filter(Boolean)
+              .sort()
+            const skip = /embed|whisper|tts|audio|dall-e|clip|moderation|rerank/i
+            const detected = ids.find((id) => !skip.test(id)) || ids[0]
+            if (detected) {
+              openaiModel = detected
+              console.error(`[gen-filter] auto-detected model: ${detected} (${ids.length} available)`)
+            } else {
+              console.error('[gen-filter] auto-detect: endpoint returned no models, keeping', openaiModel)
+            }
+          } else {
+            console.error(`[gen-filter] auto-detect failed: ${modelsRes.status}, keeping`, openaiModel)
+          }
+        } catch (e) {
+          console.error('[gen-filter] auto-detect error, keeping', openaiModel, e)
+        }
+      }
     }
   }
 
@@ -181,6 +227,53 @@ export async function POST(
 
   // Sort by startMs
   allEntries.sort((a, b) => a.startMs - b.startMs)
+
+  // Stage 2: vision-confirm review-flagged visual entries via trickplay tiles.
+  // Needs the Jellyfin item id to fetch tiles.
+  let visionStats = { confirmed: 0, dropped: 0, unverified: 0 }
+  try {
+    const jfItem = await findJellyfinItemId(jellyfinBaseUrl, jellyfinApiKey, movie.title)
+    if (jfItem && jellyfinBaseUrl && jellyfinApiKey) {
+      const { visionConfirmEntries, sweepMovie, hitsToEntries } = await import('@/lib/vision-classifier')
+      const result = await visionConfirmEntries(movieId, jfItem, allEntries, (msg) =>
+        console.error(`[gen-filter] ${msg}`)
+      )
+      allEntries.length = 0
+      allEntries.push(...result.entries)
+      visionStats = { confirmed: result.confirmed, dropped: result.dropped, unverified: result.unverified }
+      console.error(`[gen-filter] vision: confirmed=${visionStats.confirmed} dropped=${visionStats.dropped} unverified=${visionStats.unverified}`)
+
+      // Stage 3: whole-movie sweep — catches scenes subtitles never mention
+      try {
+        const settings = await db.settings.findFirst({ where: { jellyfinBaseUrl: { not: null }, jellyfinApiKey: { not: null } }, orderBy: { updatedAt: 'desc' } })
+        if (settings?.openaiBaseUrl) {
+          const sweepHits = await sweepMovie(
+            jellyfinBaseUrl.replace(/\/+$/, ''), jellyfinApiKey, jfItem,
+            { baseUrl: settings.openaiBaseUrl.replace(/\/+$/, ''), apiKey: settings.openaiApiKey || '', model: 'GLM-5.3-Flash' },
+            (msg) => console.error(`[gen-filter] ${msg}`),
+          )
+          console.error(`[gen-filter] sweep hits: ${sweepHits.length}`)
+          const sweepEntries = hitsToEntries(sweepHits, allEntries.length, allEntries)
+          allEntries.push(...sweepEntries)
+
+          // Merge clustered same-category skips into single scene-level jumps
+          const { mergeSkipEntries } = await import('@/lib/vision-classifier')
+          const mergeResult = mergeSkipEntries(allEntries)
+          allEntries.length = 0
+          allEntries.push(...mergeResult.entries)
+          console.error(`[gen-filter] sweep added ${sweepEntries.length} entry(ies); merged ${mergeResult.merged} skips into scenes`)
+
+          allEntries.sort((a, b) => a.startMs - b.startMs)
+        }
+      } catch (e) {
+        console.error('[gen-filter] sweep failed (non-fatal):', e)
+      }
+    } else {
+      console.error('[gen-filter] no Jellyfin item found, skipping vision confirmation')
+    }
+  } catch (e) {
+    console.error('[gen-filter] vision confirmation failed, keeping all entries:', e)
+  }
 
   // Build filter JSON in Angelfin format
   const filterSet = {
