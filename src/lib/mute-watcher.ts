@@ -39,6 +39,41 @@ let filterIndex: MovieFilterIndex = { byTmdb: new Map(), byImdb: new Map(), byTi
 let lastFilterLoad = 0
 let running = false
 
+// ── PLG-061 mutual exclusion ────────────────────────────────────────────────
+// The AngelFin Jellyfin plugin owns enforcement for a session when its filter
+// matched (TMDB + runtime) — it publishes that ownership at GET /AngelFin/claims.
+// While a session is claimed, THIS WATCHER MUST STAND DOWN (no Mute/Unmute/Seek).
+// See angelfin-plugin docs/MUTUAL-EXCLUSION.md. A probe failure / 404 (older
+// plugin build) means "no claims known" → watcher behaves as before.
+const CLAIMS_CACHE_MS = 2000
+let claimsCache: { ids: Set<string>; fetchedAt: number } | null = null
+
+async function getClaimedSessions(baseUrl: string, apiKey: string): Promise<Set<string>> {
+  if (claimsCache && Date.now() - claimsCache.fetchedAt < CLAIMS_CACHE_MS) return claimsCache.ids
+  let ids = new Set<string>()
+  try {
+    const res = await fetch(`${baseUrl}/AngelFin/claims`, {
+      headers: { Authorization: `MediaBrowser Token="${apiKey}"`, Accept: 'application/json' },
+      signal: AbortSignal.timeout(1500),
+    })
+    if (res.ok) {
+      const data: any = await res.json()
+      ids = new Set<string>(
+        (Array.isArray(data?.sessions) ? data.sessions : [])
+          .map((s: any) => String(s?.sessionId))
+          .filter(Boolean),
+      )
+      if (ids.size > 0) {
+        console.log(`[mute-watcher] plugin claims ${ids.size} session(s) — standing down (PLG-061)`)
+      }
+    }
+  } catch {
+    // Endpoint absent/unreachable → no claims known; proceed (legacy behavior).
+  }
+  claimsCache = { ids, fetchedAt: Date.now() }
+  return ids
+}
+
 function extractSegments(filtersJson: string): { mute: FilterSegment[]; skip: FilterSegment[] } {
   const empty = { mute: [] as FilterSegment[], skip: [] as FilterSegment[] }
   try {
@@ -169,11 +204,26 @@ async function tick(): Promise<void> {
   const sessions = await getSessions(cfg.baseUrl, cfg.apiKey)
   if (!sessions) return
 
+  // PLG-061: sessions the plugin owns (enforcing a confirmed filter match) are
+  // off-limits to this watcher — the plugin is already muting/skipping them.
+  const claimedSessions = await getClaimedSessions(cfg.baseUrl, cfg.apiKey)
+
   const activeIds = new Set<string>()
   for (const session of sessions) {
     const item = session.NowPlayingItem
     if (!item) continue
     activeIds.add(session.Id)
+
+    if (claimedSessions.has(session.Id)) {
+      // Plugin owns this session. Release any mute WE issued before standing
+      // down (the plugin reconciles its own mutes), then skip entirely.
+      const st = sessionStates.get(session.Id)
+      if (st?.mutedByUs) {
+        await sendCommand(cfg.baseUrl, cfg.apiKey, session.Id, 'Unmute')
+        sessionStates.delete(session.Id)
+      }
+      continue
+    }
 
     const segs = findSegments(item)
     if (!segs || (segs.mute.length === 0 && segs.skip.length === 0)) {
