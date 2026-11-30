@@ -235,6 +235,39 @@ export async function fetchSubtitlecatSrt(
 }
 
 /**
+ * Heuristic: does this subtitle text look like English?
+ * Samples a spread of cues and requires a majority of cue text to be
+ * mostly-ASCII with recognizable common English words. Catches mislabeled
+ * uploads (Arabic/other scripts labeled "English").
+ */
+export function looksLikeEnglish(text: string): boolean {
+  // Strip SRT structure: indices, timestamps, HTML tags
+  const lines = text
+    .split('\n')
+    .map(l => l.trim())
+    .filter(l =>
+      l &&
+      !/^\d+$/.test(l) &&
+      !l.includes('-->') &&
+      !/^<\/?[a-z][^>]*>/i.test(l)
+    )
+  if (!lines.length) return false
+  // Sample up to 60 lines spread across the file
+  const step = Math.max(1, Math.floor(lines.length / 60))
+  const sample = lines.filter((_, i) => i % step === 0).slice(0, 60)
+  const englishWords =
+    /\b(the|and|you|to|of|is|it|that|in|for|was|on|are|with|as|his|her|they|be|at|one|have|this|from|or|had|by|but|what|were|we|when|your|can|said|there|all|not|don'?t|i'?m|get|just|like|so|no|him|she|he|i)\b/i
+  let englishish = 0
+  for (const line of sample) {
+    // Printable ASCII letters/digits/punct dominate → likely Latin script
+    const printable = line.replace(/[^\x20-\x7E]/g, '').length / line.length
+    if (printable < 0.9) continue // non-Latin script (Arabic, CJK, etc.)
+    if (englishWords.test(line)) englishish++
+  }
+  return englishish / sample.length >= 0.6
+}
+
+/**
  * Search subtitlecat for a movie title and return subtitle text.
  * Prefers English subtitles by default. Tries up to 3 search results.
  *
@@ -260,6 +293,14 @@ export async function getSubtitlesFromSubtitlecat(
     console.error(`[subtitlecat] Trying: "${result.name}" (source=${result.sourceLang}, langs=${result.langCount})`)
     const text = await fetchSubtitlecatSrt(result.url, preferredLang)
     if (text) {
+      // Verify the text actually matches the preferred language — subtitlecat labels
+      // uploads by claimed language, and some "English" uploads are mislabeled
+      // (observed: an Arabic upload listed as English for The 40-Year-Old Virgin).
+      // Non-matching text produces zero classifier hits downstream, silently.
+      if (langMatches(preferredLang, 'english') && !looksLikeEnglish(text)) {
+        console.error(`[subtitlecat] Rejected "${result.name}": labeled ${preferredLang} but text is not English — trying next result`)
+        continue
+      }
       console.error(`[subtitlecat] Got subtitles from "${result.name}" (${text.length} chars)`)
       return text
     }

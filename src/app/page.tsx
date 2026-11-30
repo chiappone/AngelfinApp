@@ -463,7 +463,35 @@ export default function Home() {
       })
 
       const data = await res.json()
-      if (res.ok) {
+      if (!res.ok) {
+        setGenerateError(data.error || 'Generation failed')
+        return
+      }
+
+      if (res.status === 202 && data.jobId) {
+        // Async job started — poll until done/error.
+        const movieId = selectedMovie.id
+        for (;;) {
+          await new Promise(r => setTimeout(r, 3000))
+          const stRes = await fetch(`/api/movies/${movieId}/generate-status`)
+          if (!stRes.ok) { setGenerateError('Lost connection to the server while generating.'); return }
+          const st = await stRes.json()
+          if (st.stage) setGenerateProgress(`${st.stage}...`)
+          if (st.status === 'done') {
+            setGenerateResult({ total: st.result.totalEntries, stats: st.result.stats })
+            await refreshMovie()
+            return
+          }
+          if (st.status === 'error') {
+            setGenerateError(st.error || 'Generation failed')
+            return
+          }
+          if (st.status === 'idle') {
+            setGenerateError('Generation job was lost (server restarted). Please try again.')
+            return
+          }
+        }
+      } else if (res.ok) {
         setGenerateResult({ total: data.totalEntries, stats: data.stats })
         await refreshMovie()
       } else {
