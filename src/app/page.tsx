@@ -122,43 +122,6 @@ function AuthSection() {
   return <LoginButton />
 }
 
-// ─── Sidebar (Seerr-style) ───────────────────────────────────────────────────
-
-function Sidebar({ view, onHome }: { view: 'home' | 'detail'; onHome: () => void }) {
-  const router = useRouter()
-  const items = [
-    { icon: Film, label: 'Discover', active: view === 'home', action: onHome },
-    { icon: Settings, label: 'Settings', active: false, action: () => router.push('/settings') },
-  ]
-  return (
-    <aside className="hidden md:flex fixed left-0 top-0 bottom-0 w-56 z-40 flex-col border-r bg-card/60 backdrop-blur-sm pt-14">
-      <nav className="flex-1 px-3 py-4 space-y-1">
-        <div className="flex items-center gap-2 px-3 pb-4">
-          <img src="/logo.jpg" alt="AngelFin" className="w-8 h-8 rounded-lg object-cover" />
-          <span className="font-bold text-base tracking-tight">Angel<span className="text-primary">Fin</span></span>
-        </div>
-        {items.map(item => (
-          <button
-            key={item.label}
-            onClick={item.action}
-            className={`w-full flex items-center gap-3 rounded-md px-3 py-2.5 text-sm font-medium transition-colors ${
-              item.active
-                ? 'bg-primary/15 text-primary'
-                : 'text-muted-foreground hover:bg-muted hover:text-foreground'
-            }`}
-          >
-            <item.icon className="h-4 w-4" />
-            {item.label}
-          </button>
-        ))}
-      </nav>
-      <div className="px-6 py-4 text-xs text-muted-foreground border-t">
-        <span className="flex items-center gap-1"><Layers className="h-3 w-3" /> Manage. Share. Filter.</span>
-      </div>
-    </aside>
-  )
-}
-
 // ─── Component ────────────────────────────────────────────────────────────────
 
 export default function Home() {
@@ -519,9 +482,8 @@ export default function Home() {
   return (
     <TooltipProvider>
       <div className="min-h-screen flex flex-col bg-background">
-        <Sidebar view={view} onHome={goBack} />
         {/* Header */}
-        <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm md:pl-56">
+        <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm">
           <div className="px-4 sm:px-8 lg:px-12">
             <div className="flex items-center justify-between h-14">
               <div className="flex items-center gap-2">
@@ -569,7 +531,7 @@ export default function Home() {
         </header>
 
         {/* Main */}
-        <main className="flex-1 md:pl-56 w-full">
+        <main className="flex-1 w-full">
           <div className="px-4 sm:px-8 lg:px-12 py-6">
           {view === 'home' ? (
             <HomePage
