@@ -146,7 +146,6 @@ export default function Home() {
   const [view, setView] = useState<'home' | 'detail'>('home')
   const [loading, setLoading] = useState(false)
   const [uploadOpen, setUploadOpen] = useState(false)
-  const [viewerFilter, setViewerFilter] = useState<FilterRecord | null>(null)
   const [editFilter, setEditFilter] = useState<FilterRecord | null>(null)
 
   // Upload state
@@ -259,7 +258,6 @@ export default function Home() {
   const goBack = () => {
     setView('home')
     setSelectedMovie(null)
-    setViewerFilter(null)
   }
 
   const refreshMovie = async () => {
@@ -546,13 +544,11 @@ export default function Home() {
           ) : selectedMovie ? (
             <MovieDetailPage
               movie={selectedMovie}
-              viewerFilter={viewerFilter}
               onBack={goBack}
               onDeleteFilter={deleteFilter}
               onDeployFilter={deployFilter}
               onDeleteMovie={deleteMovie}
               onDownload={downloadFilter}
-              onViewFilter={setViewerFilter}
               onUploadOpen={() => setUploadOpen(true)}
               onEdit={openEdit}
               onGenerateOpen={() => setGenerateOpen(true)}
@@ -668,17 +664,6 @@ export default function Home() {
                 {editSubmitting ? 'Saving...' : 'Save'}
               </Button>
             </DialogFooter>
-          </DialogContent>
-        </Dialog>
-
-        {/* Filter Viewer Dialog */}
-        <Dialog open={!!viewerFilter} onOpenChange={(open) => { if (!open) setViewerFilter(null) }}>
-          <DialogContent className="max-w-5xl w-[95vw] max-h-[92vh]">
-            <DialogHeader>
-              <DialogTitle className="flex items-center gap-2"><Eye className="h-5 w-5" /> {viewerFilter?.label}</DialogTitle>
-              <DialogDescription>{viewerFilter?.description || 'Filter preview'}</DialogDescription>
-            </DialogHeader>
-            {viewerFilter && <FilterViewer filter={viewerFilter} />}
           </DialogContent>
         </Dialog>
 
@@ -1044,25 +1029,21 @@ function MovieCard({ movie, onSelect, onAdd }: { movie: MovieRecord; onSelect: (
 
 function MovieDetailPage({
   movie,
-  viewerFilter,
   onBack,
   onDeleteFilter,
   onDeployFilter,
   onDeleteMovie,
   onDownload,
-  onViewFilter,
   onUploadOpen,
   onEdit,
   onGenerateOpen,
 }: {
   movie: MovieRecord
-  viewerFilter: FilterRecord | null
   onBack: () => void
   onDeleteFilter: (id: string) => void
   onDeployFilter: (id: string) => void
   onDeleteMovie: () => void
   onDownload: (id: string) => void
-  onViewFilter: (f: FilterRecord) => void
   onUploadOpen: () => void
   onEdit: (f: FilterRecord) => void
   onGenerateOpen: () => void
@@ -1170,7 +1151,6 @@ function MovieDetailPage({
               key={filter.id}
               filter={filter}
               onDownload={() => onDownload(filter.id)}
-              onView={() => onViewFilter(filter)}
               onEdit={() => onEdit(filter)}
               onDeploy={() => onDeployFilter(filter.id)}
               onDelete={() => onDeleteFilter(filter.id)}
@@ -1187,18 +1167,17 @@ function MovieDetailPage({
 function FilterCard({
   filter,
   onDownload,
-  onView,
   onEdit,
   onDeploy,
   onDelete,
 }: {
   filter: FilterRecord
   onDownload: () => void
-  onView: () => void
   onEdit: () => void
   onDeploy: () => void
   onDelete: () => void
 }) {
+  const [expanded, setExpanded] = useState(false)
   let entryCount = 0
   try {
     const parsed = JSON.parse(filter.filtersJson)
@@ -1207,7 +1186,7 @@ function FilterCard({
   } catch { /* noop */ }
 
   return (
-    <Card>
+    <Card className={expanded ? 'ring-1 ring-primary/30' : undefined}>
       <CardContent className="p-4">
         <div className="flex items-start justify-between gap-4">
           <div className="flex-1 min-w-0">
@@ -1233,11 +1212,17 @@ function FilterCard({
           <div className="flex items-center gap-1 flex-shrink-0">
             <Tooltip>
               <TooltipTrigger asChild>
-                <Button variant="ghost" size="icon" onClick={onView}>
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  className={expanded ? 'text-primary' : undefined}
+                  onClick={() => setExpanded(e => !e)}
+                  aria-expanded={expanded}
+                >
                   <Eye className="h-4 w-4" />
                 </Button>
               </TooltipTrigger>
-              <TooltipContent>View</TooltipContent>
+              <TooltipContent>{expanded ? 'Hide details' : 'View timeline'}</TooltipContent>
             </Tooltip>
             <Tooltip>
               <TooltipTrigger asChild>
@@ -1289,6 +1274,11 @@ function FilterCard({
             </AlertDialog>
           </div>
         </div>
+        {expanded && (
+          <div className="mt-4 pt-4 border-t">
+            <FilterViewer filter={filter} />
+          </div>
+        )}
       </CardContent>
     </Card>
   )
@@ -1316,7 +1306,7 @@ function FilterViewer({ filter }: { filter: FilterRecord }) {
   }
 
   return (
-    <Tabs defaultValue="timeline" className="max-h-[72vh] overflow-y-auto">
+    <Tabs defaultValue="timeline">
       <TabsList>
         <TabsTrigger value="timeline">Timeline</TabsTrigger>
         <TabsTrigger value="stats">Stats</TabsTrigger>
@@ -1328,9 +1318,9 @@ function FilterViewer({ filter }: { filter: FilterRecord }) {
           <p className="text-muted-foreground text-center py-8">No filter entries to display.</p>
         ) : (
           <div className="space-y-3">
-            {/* Timeline bar */}
+            {/* Timeline bar — every entry rendered (no cap) */}
             <div className="relative h-6 bg-muted rounded overflow-hidden">
-              {entries.slice(0, 100).map((e, i) => {
+              {entries.map((e, i) => {
                 const start = parseTime(e.startMs ?? e.start ?? e.start_time) / 1000
                 const end = parseTime(e.endMs ?? e.end ?? e.end_time) / 1000
                 if (maxTime === 0) return null
@@ -1359,43 +1349,52 @@ function FilterViewer({ filter }: { filter: FilterRecord }) {
             </div>
 
             {/* Legend */}
-            <div className="flex gap-4 text-xs">
+            <div className="flex gap-4 text-xs flex-wrap">
               <span className="flex items-center gap-1"><div className="w-3 h-3 bg-blue-500 rounded-sm" /> Language</span>
-              <span className="flex items-center gap-1"><div className="w-3 h-3 bg-pink-500 rounded-sm" /> Sex & Nudity</span>
+              <span className="flex items-center gap-1"><div className="w-3 h-3 bg-pink-500 rounded-sm" /> Sex &amp; Nudity</span>
               <span className="flex items-center gap-1"><div className="w-3 h-3 bg-red-500 rounded-sm" /> Violence</span>
               <span className="flex items-center gap-1"><div className="w-3 h-3 bg-orange-500 rounded-sm" /> Hate</span>
+              <span className="flex items-center gap-1"><div className="w-3 h-3 bg-gray-500 rounded-sm" /> Other</span>
+              <span className="flex items-center gap-1 ml-2 text-muted-foreground"><Badge variant="secondary" className="text-[10px] px-1.5 py-0">MUTE</Badge><Badge variant="outline" className="text-[10px] px-1.5 py-0">SKIP</Badge> action</span>
             </div>
 
-            {/* Entries list */}
-            <ScrollArea className="h-80">
+            {/* Entries list — ALL entries, full details */}
+            <ScrollArea className="h-[28rem]">
               <div className="space-y-1">
-                {entries.slice(0, 200).map((e, i) => {
+                {entries.map((e, i) => {
                   const start = parseTime(e.startMs ?? e.start ?? e.start_time) / 1000
                   const end = parseTime(e.endMs ?? e.end ?? e.end_time) / 1000
                   const category = e.category || 'misc'
                   const catColor =
-                    category === 'language' ? 'bg-blue-500' :
-                    category === 'sexNudity' ? 'bg-pink-500' :
-                    category === 'violence' ? 'bg-red-500' :
-                    category === 'hate' ? 'bg-orange-500' :
-                    'bg-gray-500'
+                    category === 'language' ? '#3b82f6' :
+                    category === 'sexNudity' ? '#ec4899' :
+                    category === 'violence' ? '#ef4444' :
+                    category === 'hate' ? '#f97316' :
+                    '#6b7280'
                   const catLabel = category === 'sexNudity' ? 'Sex & Nudity' : category.charAt(0).toUpperCase() + category.slice(1)
+                  const action = (e.action === 'mute' || e.action === 'skip') ? e.action : 'skip'
+                  const desc = e.description || ''
+                  const label = e.label || ''
                   return (
-                    <div key={i} className="flex items-center gap-3 text-sm py-1 px-2 rounded hover:bg-muted/50">
-                      <span className="text-muted-foreground w-20 font-mono text-xs">
+                    <div key={i} className="flex items-start gap-3 text-sm py-1.5 px-2 rounded hover:bg-muted/50">
+                      <span className="text-muted-foreground w-32 flex-shrink-0 font-mono text-xs pt-0.5">
                         {formatTime(start)} - {formatTime(end)}
                       </span>
-                      <div className="w-2 h-2 rounded-full flex-shrink-0" style={{ backgroundColor: catColor.includes('blue') ? '#3b82f6' : catColor.includes('pink') ? '#ec4899' : catColor.includes('red') ? '#ef4444' : catColor.includes('orange') ? '#f97316' : '#6b7280' }} />
-                      <Badge variant="outline" className="text-xs">{catLabel}</Badge>
-                      <span className="truncate text-xs text-muted-foreground">{e.label || e.description || ''}</span>
+                      <div className="w-2 h-2 rounded-full flex-shrink-0 mt-1.5" style={{ backgroundColor: catColor }} />
+                      <Badge variant="outline" className="text-xs flex-shrink-0">{catLabel}</Badge>
+                      <Badge
+                        variant={action === 'mute' ? 'secondary' : 'outline'}
+                        className={`text-[10px] px-1.5 py-0 flex-shrink-0 font-mono uppercase ${action === 'mute' ? 'bg-blue-500/15 text-blue-400 border-blue-500/40' : 'text-muted-foreground'}`}
+                      >
+                        {action}
+                      </Badge>
+                      <span className="min-w-0 text-xs">
+                        {label ? <span className="font-medium">{String(label)}</span> : null}
+                        {desc ? <span className={`block text-muted-foreground ${label ? 'mt-0.5' : ''}`}>{String(desc)}</span> : null}
+                      </span>
                     </div>
                   )
                 })}
-                {entries.length > 200 && (
-                  <p className="text-xs text-muted-foreground text-center py-2">
-                    Showing 200 of {entries.length} entries
-                  </p>
-                )}
               </div>
             </ScrollArea>
           </div>
