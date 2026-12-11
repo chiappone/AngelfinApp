@@ -13,6 +13,11 @@ services:
       - NODE_ENV=production
       - PORT=3000
       - HOSTNAME=0.0.0.0
+      # PLG-062 rollback path (TESTED 2026-12-11): uncomment to hand enforcement
+      # back to the legacy watcher (fallback executor; no per-user prefs —
+      # enforces the app DB filter for everyone). Plugin claims + watcher
+      # stand-down keep the two from double-executing while both run.
+      # - ANGELFIN_MUTE_WATCHER=1
 
 volumes:
   angelfin-data:
