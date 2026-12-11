@@ -1,0 +1,587 @@
+{
+  "generatedAtUtc": "2026-12-11T18:08:58.507Z",
+  "dbFile": "/home/edb_spark/.hermes/cache/scratch/plg060/live-fresh.db",
+  "schemaVersion": 1,
+  "maxSingleIntervalMs": 600000,
+  "filtersTotal": 20,
+  "filtersExported": 20,
+  "filtersRejected": 0,
+  "filtersFailed": 0,
+  "entriesTotal": 3688,
+  "entriesExported": 3646,
+  "entriesDropped": 43,
+  "splitChunksCreated": 1,
+  "splitFilters": 1,
+  "files": [
+    {
+      "file": "out/flt_the_housemaid_2025_cmq87o5l.json",
+      "filterId": "flt_the_housemaid_2025_cmq87o5l",
+      "appFilterId": "cmq87o5ll0002ijteda90jngk",
+      "status": "exported",
+      "entryCount": 70,
+      "sourceEntryCount": 70,
+      "splitChunks": 0,
+      "runtimeSource": "stored-release-runtimeMs",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_office_romance_2026_cmq8cive.json",
+      "filterId": "flt_office_romance_2026_cmq8cive",
+      "appFilterId": "cmq8cive80001ijf0crhwe0ki",
+      "status": "exported",
+      "entryCount": 220,
+      "sourceEntryCount": 220,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_crime_101_2026_cmq9nges.json",
+      "filterId": "flt_crime_101_2026_cmq9nges",
+      "appFilterId": "cmq9ngesv0003ijn15q8by27b",
+      "status": "exported",
+      "entryCount": 177,
+      "sourceEntryCount": 177,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_the_long_walk_2025_cmql97il.json",
+      "filterId": "flt_the_long_walk_2025_cmql97il",
+      "appFilterId": "cmql97ils0002ij3j2umpcv8d",
+      "status": "exported",
+      "entryCount": 4,
+      "sourceEntryCount": 4,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_f1_2025_cmqmww6u.json",
+      "filterId": "flt_f1_2025_cmqmww6u",
+      "appFilterId": "cmqmww6uu0002ij64ae5brlbq",
+      "status": "exported",
+      "entryCount": 83,
+      "sourceEntryCount": 83,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_sinners_2025_cmqpb2m2.json",
+      "filterId": "flt_sinners_2025_cmqpb2m2",
+      "appFilterId": "cmqpb2m2u0001pk01mqjwz1lu",
+      "status": "exported",
+      "entryCount": 20,
+      "sourceEntryCount": 20,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_the_long_walk_2025_cmqq0iij.json",
+      "filterId": "flt_the_long_walk_2025_cmqq0iij",
+      "appFilterId": "cmqq0iijb0005pk01xmdl3hmw",
+      "status": "exported",
+      "entryCount": 227,
+      "sourceEntryCount": 227,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_deadpool_wolverine_2024_cmrky8cx.json",
+      "filterId": "flt_deadpool_wolverine_2024_cmrky8cx",
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "status": "exported",
+      "entryCount": 259,
+      "sourceEntryCount": 302,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_the_long_walk_2025_cmwwob0u.json",
+      "filterId": "flt_the_long_walk_2025_cmwwob0u",
+      "appFilterId": "cmwwob0uq0001md3s0uvqrg68",
+      "status": "exported",
+      "entryCount": 632,
+      "sourceEntryCount": 632,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_wuthering_heights_2026_cmwwqt9t.json",
+      "filterId": "flt_wuthering_heights_2026_cmwwqt9t",
+      "appFilterId": "cmwwqt9t70001o46rv39h4ath",
+      "status": "exported",
+      "entryCount": 36,
+      "sourceEntryCount": 36,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_wuthering_heights_2026_cmwx0vd8.json",
+      "filterId": "flt_wuthering_heights_2026_cmwx0vd8",
+      "appFilterId": "cmwx0vd880001qt2j0ielu247",
+      "status": "exported",
+      "entryCount": 81,
+      "sourceEntryCount": 81,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_wuthering_heights_2026_cmwz9hk9.json",
+      "filterId": "flt_wuthering_heights_2026_cmwz9hk9",
+      "appFilterId": "cmwz9hk9d0001qk1sx1v9rxs7",
+      "status": "exported",
+      "entryCount": 72,
+      "sourceEntryCount": 72,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_wuthering_heights_2026_cmwz9nq4.json",
+      "filterId": "flt_wuthering_heights_2026_cmwz9nq4",
+      "appFilterId": "cmwz9nq480001pr0fn4uoxipp",
+      "status": "exported",
+      "entryCount": 62,
+      "sourceEntryCount": 62,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": [
+        "cumulative skip coverage 16.2% exceeds warning threshold 15% of runtime"
+      ]
+    },
+    {
+      "file": "out/flt_wuthering_heights_2026_cmwza13n.json",
+      "filterId": "flt_wuthering_heights_2026_cmwza13n",
+      "appFilterId": "cmwza13n00001ph0elmwre2lu",
+      "status": "exported",
+      "entryCount": 52,
+      "sourceEntryCount": 52,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": [
+        "cumulative skip coverage 21.7% exceeds warning threshold 15% of runtime"
+      ]
+    },
+    {
+      "file": "out/flt_the_housemaid_2025_cmwzmb16.json",
+      "filterId": "flt_the_housemaid_2025_cmwzmb16",
+      "appFilterId": "cmwzmb16o0001mw01tzixcxr0",
+      "status": "exported",
+      "entryCount": 164,
+      "sourceEntryCount": 164,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_10_things_i_hate_about_you_1999_cmwzmv9h.json",
+      "filterId": "flt_10_things_i_hate_about_you_1999_cmwzmv9h",
+      "appFilterId": "cmwzmv9h40002nr01dblpyka7",
+      "status": "exported",
+      "entryCount": 121,
+      "sourceEntryCount": 121,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_the_40_year_old_virgin_2005_cmx3oaeh.json",
+      "filterId": "flt_the_40_year_old_virgin_2005_cmx3oaeh",
+      "appFilterId": "cmx3oaeh20007nr01595ys9m8",
+      "status": "exported",
+      "entryCount": 15,
+      "sourceEntryCount": 15,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_the_40_year_old_virgin_2005_cmx3qrwq.json",
+      "filterId": "flt_the_40_year_old_virgin_2005_cmx3qrwq",
+      "appFilterId": "cmx3qrwqb0001kf01ulg1vjab",
+      "status": "exported",
+      "entryCount": 613,
+      "sourceEntryCount": 613,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_the_40_year_old_virgin_2005_cmx3s6bk.json",
+      "filterId": "flt_the_40_year_old_virgin_2005_cmx3s6bk",
+      "appFilterId": "cmx3s6bk70001ql01d6ixpzzo",
+      "status": "exported",
+      "entryCount": 576,
+      "sourceEntryCount": 576,
+      "splitChunks": 0,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": []
+    },
+    {
+      "file": "out/flt_the_housemaid_2025_cmxhxi7i.json",
+      "filterId": "flt_the_housemaid_2025_cmxhxi7i",
+      "appFilterId": "cmxhxi7i90001qr012yj52uqc",
+      "status": "exported",
+      "entryCount": 162,
+      "sourceEntryCount": 161,
+      "splitChunks": 1,
+      "runtimeSource": "jellyfin-RunTimeTicks",
+      "validationErrors": [],
+      "capWarnings": [
+        "cumulative skip coverage 18.1% exceeds warning threshold 15% of runtime"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry fucking idiot@6491227: endMs 6493186 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry You want to be an annoying prick, do it this side!@6507482: endMs 6509764 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry prick@6507602: endMs 6509644 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry You're gonna die in there, you dumb fuck!@6509691: endMs 6511972 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry dumb fuck@6509811: endMs 6511852 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry Fuck!@6828941: endMs 6829972 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry Fuck@6829061: endMs 6829852 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry And we're doing just fine, you piece of shit.@6850941: endMs 6853139 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry piece of shit@6851061: endMs 6853019 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry greasy tits, preening slut@6856519: endMs 6860519 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry indestructible, motherfucker.@6871774: endMs 6874097 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry motherfucker@6871894: endMs 6873977 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry What the fuck is happening here?@6894774: endMs 6896431 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry What the fuck@6894894: endMs 6896311 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry And you look damn good in that suit.@6918357: endMs 6921847 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry that the TVA could undo some pretty awful shit in his timeline.@6972899: endMs 6976681 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry awful shit@6973019: endMs 6976561 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry Fuck off!@7019607: endMs 7020889 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry Fuck off!@7019727: endMs 7020769 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry About damn time.@7072691: endMs 7074181 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry angry vibrator@7077352: endMs 7080061 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry And this little ancient anal shit-knot is Mary Puppins.@7087524: endMs 7091306 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry treat yourself to a little stroke@7093811: endMs 7095477 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry - Get the tongue. There it is. - Oh, my God! Motherfucker!@7097024: endMs 7100306 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry Motherfucker!@7097144: endMs 7100186 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry armadillo fucked a gremlin@7100352: endMs 7104061 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry bed of gonorrhea@7104227: endMs 7105519 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry fucking dog@7130686: endMs 7132644 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry A megalomaniacal, psychotic asshole.@7622274: endMs 7624681 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry psychotic asshole@7622394: endMs 7624561 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry dime-store nut-milk@7624727: endMs 7628436 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry She can lick my goddamn cinnamon ring clean and kick rocks all the way to bald hell.@7630191: endMs 7633972 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry goddamn cinnamon ring@7630311: endMs 7633852 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry In fact, I don't give a shit if she removes all my skin and...@7633899: endMs 7636347 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry don't give a shit@7634019: endMs 7636227 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry cum-gutter existence@7638436: endMs 7641394 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry is light that fuck-box on fire, I still won't die happy.@7641441: endMs 7644431 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry light that fuck-box on fire@7641561: endMs 7644311 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry Holy shit, girl. You crazy.@7644357: endMs 7646347 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry Holy shit@7644477: endMs 7646227 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry husk-fucked the charred remains@7648186: endMs 7651936 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry gargling Juggernaut's juggernuts@7652102: endMs 7653852 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "movie": "Deadpool & Wolverine",
+      "label": "Auto-generated",
+      "severity": "entry-dropped",
+      "reason": "entry fuckface@7657144: endMs 7658436 exceeds runtimeMs 6486229"
+    },
+    {
+      "appFilterId": "cmwz9nq480001pr0fn4uoxipp",
+      "movie": "“Wuthering Heights”",
+      "label": "Auto-generated",
+      "severity": "cap-warning",
+      "reason": "cumulative skip coverage 16.2% exceeds warning threshold 15% of runtime"
+    },
+    {
+      "appFilterId": "cmwza13n00001ph0elmwre2lu",
+      "movie": "“Wuthering Heights”",
+      "label": "Auto-generated",
+      "severity": "cap-warning",
+      "reason": "cumulative skip coverage 21.7% exceeds warning threshold 15% of runtime"
+    },
+    {
+      "appFilterId": "cmxhxi7i90001qr012yj52uqc",
+      "movie": "The Housemaid",
+      "label": "Auto-generated",
+      "severity": "cap-warning",
+      "reason": "cumulative skip coverage 18.1% exceeds warning threshold 15% of runtime"
+    }
+  ]
+}

@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "filterId": "flt_wuthering_heights_2026_cmwz9hk9",
+  "revisionId": null,
+  "revision": 1,
+  "work": {
+    "tmdbId": 1316092,
+    "imdbId": "tt32897959",
+    "title": "“Wuthering Heights”",
+    "year": 2026,
+    "mediaType": "movie"
+  },
+  "edition": {
+    "name": "theatrical",
+    "runtimeMs": 8169301,
+    "frameRate": 23.976025,
+    "audioLanguage": "eng",
+    "subtitleLanguages": [
+      "eng"
+    ],
+    "runtimeSource": "jellyfin-RunTimeTicks",
+    "jellyfinItemId": "290fed73cf9bb53cb387da3ed40523a2"
+  },
+  "coverage": {
+    "language": "complete",
+    "sexNudity": "complete",
+    "violence": "complete",
+    "substances": "notAnalyzed",
+    "misc": "complete"
+  },
+  "entries": [
+    {
+      "startMs": 71399,
+      "endMs": 72600,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "erection",
+      "severity": 3,
+      "label": "He's got a stiffy",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 72736,
+      "endMs": 75202,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 1,
+      "label": "You dirty boys",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 93692,
+      "endMs": 95952,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 288219,
+      "endMs": 290345,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "fucking horse",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 334498,
+      "endMs": 337230,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "vulgar",
+      "severity": 2,
+      "label": "pissed up the wall",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 359390,
+      "endMs": 363886,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild profanity",
+      "severity": 2,
+      "label": "little sod",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 532662,
+      "endMs": 535496,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "slur",
+      "severity": 3,
+      "label": "Bastards",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 998000,
+      "endMs": 1028000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "woman lying in intimate close-up (v0.40) + woman lying in intimate pose (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1198000,
+      "endMs": 1208000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "woman topless by window (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1321779,
+      "endMs": 1323612,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Arsehole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1330137,
+      "endMs": 1331575,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck off, you silly woman.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1330257,
+      "endMs": 1331455,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Fuck off",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1478000,
+      "endMs": 1488000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "candlelit intimate seated scene (v0.30)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1513000,
+      "endMs": 1528000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "bare back skin visible (v0.85)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1573000,
+      "endMs": 1583000,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "violence",
+      "severity": 4,
+      "label": "[VISION v0.70] blood on stone floor",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1623000,
+      "endMs": 1633000,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "violence",
+      "severity": 4,
+      "label": "[VISION v0.60] blood on ground near body",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 2168000,
+      "endMs": 2193000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "passionate kiss couple (v0.70)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 2223000,
+      "endMs": 2298000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "intimate embrace in bed (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 2225562,
+      "endMs": 2229144,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Ooh, fucking hell.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2225682,
+      "endMs": 2229024,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "fucking hell",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2232327,
+      "endMs": 2234056,
+      "recommendedAction": "mute",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 2,
+      "label": "I'll break your teeth",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2318000,
+      "endMs": 2328000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "bare shoulder skin closeup (v0.50)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 2368000,
+      "endMs": 2383000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "bodice pulled down exposed (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 2470062,
+      "endMs": 2471992,
+      "recommendedAction": "mute",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 2,
+      "label": "you will kill me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2538000,
+      "endMs": 2548000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "passionate kiss couple faces (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 2580177,
+      "endMs": 2582945,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "Ingrate! Slattern!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2988000,
+      "endMs": 3003000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "woman bares shoulders chest (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 3073000,
+      "endMs": 3123000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "man on top of woman (v0.85)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 3298000,
+      "endMs": 3308000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "woman lying on lawn (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 3418000,
+      "endMs": 3433000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "woman in red robe (v0.50)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 3598000,
+      "endMs": 3608000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "Bare shoulders in dim room (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 4043000,
+      "endMs": 4053000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "man embraces woman intimately (v0.72)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 4818000,
+      "endMs": 4838000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "person lying semi-nude under blanket (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 5273000,
+      "endMs": 5318000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "woman bare back in bed (v0.80)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 5368000,
+      "endMs": 5513000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "passionate carriage embrace (v0.90) + bare shoulders intimate touching (v0.90)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 5918000,
+      "endMs": 5968000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "shirtless man in dim room (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 5993000,
+      "endMs": 6028000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "shirtless man embracing woman (v0.60) + couple embracing on bed (v0.50)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6045680,
+      "endMs": 6046951,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "You bitch.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6045800,
+      "endMs": 6046831,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6058000,
+      "endMs": 6093000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple embracing closely (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6065727,
+      "endMs": 6076061,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 4,
+      "label": "I'll kill him threat + I'll crush his ribs + I'll tear his heart out + I'll slit his throat",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6076197,
+      "endMs": 6078428,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6109196,
+      "endMs": 6118943,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 4,
+      "label": "would you really kill him + I'll break his neck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6118000,
+      "endMs": 6128000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple kissing in bed (v0.50)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6188000,
+      "endMs": 6198000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "man holding woman close (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6255112,
+      "endMs": 6256575,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "would you like me to show you",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6289012,
+      "endMs": 6290950,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "do you want me to stop",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6315269,
+      "endMs": 6316833,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "do you want me to stop",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6344001,
+      "endMs": 6356213,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "do you want me to stop + do you want me to stop",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6383876,
+      "endMs": 6386001,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mildInsult",
+      "severity": 1,
+      "label": "filthy creature",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6453000,
+      "endMs": 6468000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "bare body lying in bed (v0.50)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6498000,
+      "endMs": 6548000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple in intimate embrace (v0.50) + hands on woman's chest (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6578000,
+      "endMs": 6588000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "woman lies with man beside her (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6643000,
+      "endMs": 6678000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "figures close in dim room (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6683000,
+      "endMs": 6693000,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "violence",
+      "severity": 4,
+      "label": "[VISION v0.60] burning letters in hearth fire",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6793000,
+      "endMs": 6803000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "two women close together (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6938000,
+      "endMs": 6948000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple near fire embracing (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6973000,
+      "endMs": 6983000,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "violence",
+      "severity": 4,
+      "label": "[VISION v0.60] letter burning in flames",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6983000,
+      "endMs": 6993000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "figures sitting together outdoors (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 7127882,
+      "endMs": 7130480,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "verbalAbuse",
+      "severity": 2,
+      "label": "Stop it. Stop it",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7136589,
+      "endMs": 7139129,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "wicked creature",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7146104,
+      "endMs": 7149805,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "revolting",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7158000,
+      "endMs": 7168000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "bare shoulder exposed in dark (v0.70)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 7181304,
+      "endMs": 7184141,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "devil",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7196215,
+      "endMs": 7197548,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "accusation",
+      "severity": 3,
+      "label": "you are a torturer",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7263000,
+      "endMs": 7278000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "intimate face close embrace (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 7328000,
+      "endMs": 7383000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple lying close together (v0.70)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 7335619,
+      "endMs": 7337592,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "deathThreat",
+      "severity": 4,
+      "label": "you would kill me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7663000,
+      "endMs": 7678000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "man embracing woman in bed (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 7698000,
+      "endMs": 7728000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple lying together in bed (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 7763000,
+      "endMs": 7783000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "passionate kiss on moors (v0.50)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 8023000,
+      "endMs": 8053000,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "violence",
+      "severity": 4,
+      "label": "[VISION v0.80] Dolby logo appears with credits",
+      "provenance": {
+        "source": "sweep"
+      }
+    }
+  ],
+  "meta": {
+    "label": "Auto-generated",
+    "description": "AI+vision+sweep+scene-merge. 72 entries (9 skips merged).",
+    "counts": {
+      "mute": 22,
+      "skip": 50
+    }
+  },
+  "exportNotes": {
+    "appFilterId": "cmwz9hk9d0001qk1sx1v9rxs7",
+    "appVersion": 1,
+    "appSource": "ai-generated",
+    "isVerified": false,
+    "exportedAtUtc": "2026-12-11T18:08:58.767Z",
+    "generator": "plg060-export-filters.mjs",
+    "jellyfinMatchedName": "\"Wuthering Heights\"",
+    "jellyfinTmdbMatched": true,
+    "entryWarnings": []
+  }
+}

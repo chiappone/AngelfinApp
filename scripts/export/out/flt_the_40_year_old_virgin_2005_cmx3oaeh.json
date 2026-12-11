@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "filterId": "flt_the_40_year_old_virgin_2005_cmx3oaeh",
+  "revisionId": null,
+  "revision": 1,
+  "work": {
+    "tmdbId": 6957,
+    "imdbId": "tt0405422",
+    "title": "The 40 Year-Old Virgin",
+    "year": 2005,
+    "mediaType": "movie"
+  },
+  "edition": {
+    "name": "theatrical",
+    "runtimeMs": 7947419,
+    "frameRate": 23.976025,
+    "audioLanguage": "eng",
+    "subtitleLanguages": [
+      "eng"
+    ],
+    "runtimeSource": "jellyfin-RunTimeTicks",
+    "jellyfinItemId": "e5cb5558120020e7bc41a64b23c36bc5"
+  },
+  "coverage": {
+    "language": "notAnalyzed",
+    "sexNudity": "complete",
+    "violence": "complete",
+    "substances": "notAnalyzed",
+    "misc": "complete"
+  },
+  "entries": [
+    {
+      "startMs": 43000,
+      "endMs": 53000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "nude woman in bathtub (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 868000,
+      "endMs": 873000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "person lying on bed (v0.30)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1268000,
+      "endMs": 1298000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "intimate bedroom straddling scene (v0.70) + intimate bedroom straddling scene (v0.70)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1308000,
+      "endMs": 1323000,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "violence",
+      "severity": 4,
+      "label": "[VISION v0.70] woman bleeding from mouth + [VISION v0.70] woman bleeding from mouth",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1753000,
+      "endMs": 1763000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple kissing in car (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 2498000,
+      "endMs": 2623000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "shirtless man on massage table (v0.90) + shirtless man on massage table (v0.90)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 3233000,
+      "endMs": 3273000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "TV shows topless woman (v0.80) + TV screen shows topless woman (v0.85)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 3528000,
+      "endMs": 3538000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "woman in revealing pink top (v0.60)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 4358000,
+      "endMs": 4428000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple in bed together (v0.60) + couple intimate in bed (v0.60) + woman atop man in bed (v0.50) (+7 cues)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 4498000,
+      "endMs": 4508000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "shirtless man on bed (v0.20)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 5088000,
+      "endMs": 5103000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "two women embracing closely (v0.70)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 5608000,
+      "endMs": 5628000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "intimate couch embrace couple (v0.75)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6308000,
+      "endMs": 6363000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple kissing passionately on bed (v0.80)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 6823000,
+      "endMs": 7093000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "woman in bra intimate bedroom (v0.70) + woman in bra intimate scene (v0.70) (+9 cues) (+10 cues)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 7468000,
+      "endMs": 7743000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "passionate kissing embrace outdoors (v0.60) + couple kissing in bed (v0.80) + couple kissing in bed (v0.80) (+13 cues) (+14 cues)",
+      "provenance": {
+        "source": "sweep"
+      }
+    }
+  ],
+  "meta": {
+    "label": "Auto-generated",
+    "description": "AI-generated filter (profanity, sexNudity). 15 entries.",
+    "counts": {
+      "mute": 0,
+      "skip": 15
+    }
+  },
+  "exportNotes": {
+    "appFilterId": "cmx3oaeh20007nr01595ys9m8",
+    "appVersion": 1,
+    "appSource": "ai-generated",
+    "isVerified": false,
+    "exportedAtUtc": "2026-12-11T18:08:58.822Z",
+    "generator": "plg060-export-filters.mjs",
+    "jellyfinMatchedName": "The 40 Year Old Virgin",
+    "jellyfinTmdbMatched": true,
+    "entryWarnings": []
+  }
+}

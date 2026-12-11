@@ -1,0 +1,1006 @@
+{
+  "revalidatedAtUtc": "2026-12-11T18:08:58.901Z",
+  "documentsChecked": 20,
+  "clean": 20,
+  "mismatched": 0,
+  "results": [
+    {
+      "file": "flt_10_things_i_hate_about_you_1999_cmwzmv9h.json",
+      "filterId": "flt_10_things_i_hate_about_you_1999_cmwzmv9h",
+      "appFilterId": "cmwzmv9h40002nr01dblpyka7",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_crime_101_2026_cmq9nges.json",
+      "filterId": "flt_crime_101_2026_cmq9nges",
+      "appFilterId": "cmq9ngesv0003ijn15q8by27b",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_deadpool_wolverine_2024_cmrky8cx.json",
+      "filterId": "flt_deadpool_wolverine_2024_cmrky8cx",
+      "appFilterId": "cmrky8cx30008pk01lttz3p5w",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_f1_2025_cmqmww6u.json",
+      "filterId": "flt_f1_2025_cmqmww6u",
+      "appFilterId": "cmqmww6uu0002ij64ae5brlbq",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_office_romance_2026_cmq8cive.json",
+      "filterId": "flt_office_romance_2026_cmq8cive",
+      "appFilterId": "cmq8cive80001ijf0crhwe0ki",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_sinners_2025_cmqpb2m2.json",
+      "filterId": "flt_sinners_2025_cmqpb2m2",
+      "appFilterId": "cmqpb2m2u0001pk01mqjwz1lu",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_40_year_old_virgin_2005_cmx3oaeh.json",
+      "filterId": "flt_the_40_year_old_virgin_2005_cmx3oaeh",
+      "appFilterId": "cmx3oaeh20007nr01595ys9m8",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_40_year_old_virgin_2005_cmx3qrwq.json",
+      "filterId": "flt_the_40_year_old_virgin_2005_cmx3qrwq",
+      "appFilterId": "cmx3qrwqb0001kf01ulg1vjab",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_40_year_old_virgin_2005_cmx3s6bk.json",
+      "filterId": "flt_the_40_year_old_virgin_2005_cmx3s6bk",
+      "appFilterId": "cmx3s6bk70001ql01d6ixpzzo",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_housemaid_2025_cmq87o5l.json",
+      "filterId": "flt_the_housemaid_2025_cmq87o5l",
+      "appFilterId": "cmq87o5ll0002ijteda90jngk",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true
+        },
+        {
+          "name": "edition.name-vs-stored-release",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_housemaid_2025_cmwzmb16.json",
+      "filterId": "flt_the_housemaid_2025_cmwzmb16",
+      "appFilterId": "cmwzmb16o0001mw01tzixcxr0",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_housemaid_2025_cmxhxi7i.json",
+      "filterId": "flt_the_housemaid_2025_cmxhxi7i",
+      "appFilterId": "cmxhxi7i90001qr012yj52uqc",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "schema-v1-cap-warnings",
+          "ok": true,
+          "detail": "cumulative skip coverage 18.1% exceeds warning threshold 15% of runtime"
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_long_walk_2025_cmql97il.json",
+      "filterId": "flt_the_long_walk_2025_cmql97il",
+      "appFilterId": "cmql97ils0002ij3j2umpcv8d",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_long_walk_2025_cmqq0iij.json",
+      "filterId": "flt_the_long_walk_2025_cmqq0iij",
+      "appFilterId": "cmqq0iijb0005pk01xmdl3hmw",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_the_long_walk_2025_cmwwob0u.json",
+      "filterId": "flt_the_long_walk_2025_cmwwob0u",
+      "appFilterId": "cmwwob0uq0001md3s0uvqrg68",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_wuthering_heights_2026_cmwwqt9t.json",
+      "filterId": "flt_wuthering_heights_2026_cmwwqt9t",
+      "appFilterId": "cmwwqt9t70001o46rv39h4ath",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_wuthering_heights_2026_cmwx0vd8.json",
+      "filterId": "flt_wuthering_heights_2026_cmwx0vd8",
+      "appFilterId": "cmwx0vd880001qt2j0ielu247",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_wuthering_heights_2026_cmwz9hk9.json",
+      "filterId": "flt_wuthering_heights_2026_cmwz9hk9",
+      "appFilterId": "cmwz9hk9d0001qk1sx1v9rxs7",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_wuthering_heights_2026_cmwz9nq4.json",
+      "filterId": "flt_wuthering_heights_2026_cmwz9nq4",
+      "appFilterId": "cmwz9nq480001pr0fn4uoxipp",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "schema-v1-cap-warnings",
+          "ok": true,
+          "detail": "cumulative skip coverage 16.2% exceeds warning threshold 15% of runtime"
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "file": "flt_wuthering_heights_2026_cmwza13n.json",
+      "filterId": "flt_wuthering_heights_2026_cmwza13n",
+      "appFilterId": "cmwza13n00001ph0elmwre2lu",
+      "checks": [
+        {
+          "name": "schema-v1-validation",
+          "ok": true
+        },
+        {
+          "name": "schema-v1-cap-warnings",
+          "ok": true,
+          "detail": "cumulative skip coverage 21.7% exceeds warning threshold 15% of runtime"
+        },
+        {
+          "name": "source-filter-found",
+          "ok": true
+        },
+        {
+          "name": "edition.runtimeMs-vs-stored-release",
+          "ok": true,
+          "detail": "no stored release runtime in source filter (n/a)"
+        },
+        {
+          "name": "edition.runtimeMs-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.frameRate-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.audioLanguage-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "edition.subtitleLanguages-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "work.tmdbId-vs-jellyfin",
+          "ok": true
+        },
+        {
+          "name": "entries-vs-source",
+          "ok": true
+        },
+        {
+          "name": "resolveAction-language-default-preserved",
+          "ok": true
+        }
+      ],
+      "ok": true
+    }
+  ]
+}

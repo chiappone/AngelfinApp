@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "filterId": "flt_the_housemaid_2025_cmq87o5l",
+  "revisionId": null,
+  "revision": 1,
+  "work": {
+    "tmdbId": 1368166,
+    "imdbId": "tt27543632",
+    "title": "The Housemaid",
+    "year": 2025,
+    "mediaType": "movie"
+  },
+  "edition": {
+    "name": "Blu-ray 2025",
+    "runtimeMs": 7882005,
+    "frameRate": 23.976025,
+    "audioLanguage": "eng",
+    "subtitleLanguages": [
+      "eng"
+    ],
+    "runtimeSource": "stored-release-runtimeMs",
+    "jellyfinItemId": "5c9c417a0ae7ae8df0cb7fc92b63b1d0"
+  },
+  "coverage": {
+    "language": "complete",
+    "sexNudity": "complete",
+    "violence": "complete",
+    "substances": "notAnalyzed",
+    "misc": "complete"
+  },
+  "entries": [
+    {
+      "startMs": 815607,
+      "endMs": 816892,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 857301,
+      "endMs": 858889,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "bullshit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 892597,
+      "endMs": 894708,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1415816,
+      "endMs": 1418753,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1508474,
+      "endMs": 1510410,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1930243,
+      "endMs": 1932398,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2025555,
+      "endMs": 2027274,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2559828,
+      "endMs": 2562809,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2568837,
+      "endMs": 2571252,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2595124,
+      "endMs": 2597714,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2638559,
+      "endMs": 2639974,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "bullshit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2775870,
+      "endMs": 2778417,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2802201,
+      "endMs": 2804008,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2963492,
+      "endMs": 2965255,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3033040,
+      "endMs": 3035803,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3174834,
+      "endMs": 3176248,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3262878,
+      "endMs": 3264423,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3320458,
+      "endMs": 3323308,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3323069,
+      "endMs": 3326703,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "damn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3328000,
+      "endMs": 3424000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 4,
+      "label": "Andrew and Millie sex scene (song montage)",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3529928,
+      "endMs": 3531952,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3729170,
+      "endMs": 3731586,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3879886,
+      "endMs": 3881954,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "hell",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3999963,
+      "endMs": 4001682,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4190327,
+      "endMs": 4191916,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4201729,
+      "endMs": 4203796,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "asshole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4208780,
+      "endMs": 4212370,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4228930,
+      "endMs": 4231868,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4370280,
+      "endMs": 4485653,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexualContent",
+      "severity": 4,
+      "label": "Andrew and Millie implied sex scene in bathroom",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4557389,
+      "endMs": 4564375,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "hell",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4595862,
+      "endMs": 4599192,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4599518,
+      "endMs": 4601454,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4703491,
+      "endMs": 4705821,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "jesus christ",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4712631,
+      "endMs": 4714046,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4732825,
+      "endMs": 4735501,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "asshole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4749842,
+      "endMs": 4752779,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "goddamn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4922223,
+      "endMs": 5059269,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "psychologicalAbuse",
+      "severity": 4,
+      "label": "Andrew locks Nina in room, forces hair plucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4949128,
+      "endMs": 4952501,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5056105,
+      "endMs": 5057389,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5148928,
+      "endMs": 5192620,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "psychologicalAbuse",
+      "severity": 4,
+      "label": "Andrew forces Nina to redo hair plucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5187801,
+      "endMs": 5190740,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5447409,
+      "endMs": 5451956,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5525225,
+      "endMs": 5526988,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "hell",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5624586,
+      "endMs": 5626175,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "bullshit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5714980,
+      "endMs": 5717569,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5758188,
+      "endMs": 5802882,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "gore",
+      "severity": 5,
+      "label": "Andrew demands Millie carve 21 lines into stomach",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5963263,
+      "endMs": 6023015,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "gore",
+      "severity": 4,
+      "label": "Aftermath of forced self-harm, Nina leaves Cece",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6130909,
+      "endMs": 6182086,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "physicalViolence",
+      "severity": 3,
+      "label": "Millie locks Andrew in room, physical struggle",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6132789,
+      "endMs": 6134595,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "asshole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6136880,
+      "endMs": 6139209,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "god damn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6136880,
+      "endMs": 6139209,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "damn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6151982,
+      "endMs": 6154877,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6170609,
+      "endMs": 6171981,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6184145,
+      "endMs": 6186996,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6187800,
+      "endMs": 6189737,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6364360,
+      "endMs": 6606553,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "gore",
+      "severity": 5,
+      "label": "Tooth extraction demand, dish breaking, forced tooth pull",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6412329,
+      "endMs": 6414353,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6470909,
+      "endMs": 6473629,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6480005,
+      "endMs": 6482595,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6501462,
+      "endMs": 6503137,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6745575,
+      "endMs": 6747643,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6759110,
+      "endMs": 6760743,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6782394,
+      "endMs": 6785637,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "motherfucker",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6793928,
+      "endMs": 6796387,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6817473,
+      "endMs": 6820584,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6823784,
+      "endMs": 6826068,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6990733,
+      "endMs": 6992365,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "cunt",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7015053,
+      "endMs": 7087078,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "gore",
+      "severity": 5,
+      "label": "Andrew's death scene, throat cut implied",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7141875,
+      "endMs": 7155972,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "gore",
+      "severity": 4,
+      "label": "Nina arranges cleanup of Andrew's body",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7180610,
+      "endMs": 7255246,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "gore",
+      "severity": 3,
+      "label": "Police discuss Andrew's injuries, dental evidence",
+      "provenance": {
+        "source": "llm"
+      }
+    }
+  ],
+  "meta": {
+    "label": "Profanity Skip",
+    "description": "AI-generated profanity filter from SDH subtitles - 70 segments",
+    "counts": {
+      "mute": 0,
+      "skip": 70
+    }
+  },
+  "exportNotes": {
+    "appFilterId": "cmq87o5ll0002ijteda90jngk",
+    "appVersion": 1,
+    "appSource": "ai-generated",
+    "isVerified": false,
+    "exportedAtUtc": "2026-12-11T18:08:58.560Z",
+    "generator": "plg060-export-filters.mjs",
+    "jellyfinMatchedName": "The Housemaid",
+    "jellyfinTmdbMatched": true,
+    "entryWarnings": []
+  }
+}

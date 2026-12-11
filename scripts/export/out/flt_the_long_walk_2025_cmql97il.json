@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "filterId": "flt_the_long_walk_2025_cmql97il",
+  "revisionId": null,
+  "revision": 1,
+  "work": {
+    "tmdbId": 604079,
+    "imdbId": "tt10374610",
+    "title": "The Long Walk",
+    "year": 2025,
+    "mediaType": "movie"
+  },
+  "edition": {
+    "name": "theatrical",
+    "runtimeMs": 6484576,
+    "frameRate": 23.976025,
+    "audioLanguage": "eng",
+    "subtitleLanguages": [
+      "eng"
+    ],
+    "runtimeSource": "jellyfin-RunTimeTicks",
+    "jellyfinItemId": "9f392b3a2be946d64b0e5e079148c900"
+  },
+  "coverage": {
+    "language": "complete",
+    "sexNudity": "notAnalyzed",
+    "violence": "notAnalyzed",
+    "substances": "notAnalyzed",
+    "misc": "complete"
+  },
+  "entries": [
+    {
+      "startMs": 3169611,
+      "endMs": 3171200,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "life worse. What kind of bullshit is that?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3169731,
+      "endMs": 3171080,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "bullshit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3173398,
+      "endMs": 3175509,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[in English] What the fuck is a consultant anyway?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3173518,
+      "endMs": 3175389,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    }
+  ],
+  "meta": {
+    "label": "Auto-generated",
+    "description": "AI-generated filter (profanity, sexNudity). 4 entries.",
+    "counts": {
+      "mute": 0,
+      "skip": 4
+    }
+  },
+  "exportNotes": {
+    "appFilterId": "cmql97ils0002ij3j2umpcv8d",
+    "appVersion": 1,
+    "appSource": "ai-generated",
+    "isVerified": false,
+    "exportedAtUtc": "2026-12-11T18:08:58.654Z",
+    "generator": "plg060-export-filters.mjs",
+    "jellyfinMatchedName": "The Long Walk",
+    "jellyfinTmdbMatched": true,
+    "entryWarnings": []
+  }
+}

@@ -1,0 +1,2228 @@
+{
+  "schemaVersion": 1,
+  "filterId": "flt_crime_101_2026_cmq9nges",
+  "revisionId": null,
+  "revision": 1,
+  "work": {
+    "tmdbId": 1171145,
+    "imdbId": "tt32430579",
+    "title": "Crime 101",
+    "year": 2026,
+    "mediaType": "movie"
+  },
+  "edition": {
+    "name": "theatrical",
+    "runtimeMs": 8544375,
+    "frameRate": 24,
+    "audioLanguage": "eng",
+    "subtitleLanguages": [
+      "eng",
+      "ara",
+      "aze",
+      "bul",
+      "cat",
+      "ces",
+      "dan",
+      "deu",
+      "ell",
+      "spa",
+      "est",
+      "eus",
+      "fin",
+      "fra",
+      "glg",
+      "heb",
+      "hin",
+      "hrv",
+      "hun",
+      "hye",
+      "ind",
+      "isl",
+      "ita",
+      "jpn",
+      "kaz",
+      "khm",
+      "kan",
+      "kor",
+      "kir",
+      "lit",
+      "lav",
+      "mkd",
+      "mal",
+      "msa",
+      "mya",
+      "nob",
+      "nld",
+      "pol",
+      "por",
+      "ron",
+      "rus",
+      "slk",
+      "slv",
+      "sqi",
+      "srp",
+      "swe",
+      "tam",
+      "tel",
+      "tha",
+      "tur",
+      "ukr",
+      "vie",
+      "zho"
+    ],
+    "runtimeSource": "jellyfin-RunTimeTicks",
+    "jellyfinItemId": "21b2987a307ff88465111347bb549079"
+  },
+  "coverage": {
+    "language": "complete",
+    "sexNudity": "complete",
+    "violence": "notAnalyzed",
+    "substances": "notAnalyzed",
+    "misc": "complete"
+  },
+  "entries": [
+    {
+      "startMs": 603500,
+      "endMs": 605541,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 631708,
+      "endMs": 633250,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "Jesus",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 693463,
+      "endMs": 694953,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Ali] What the fuck?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 693583,
+      "endMs": 694833,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "What the fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 703666,
+      "endMs": 705000,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking house",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 787166,
+      "endMs": 788708,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "Fuckin'",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 869671,
+      "endMs": 871453,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- [metal clangs] - [Davis] Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 869791,
+      "endMs": 871333,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1012083,
+      "endMs": 1014208,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1174255,
+      "endMs": 1176578,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Oh, don't fucking start on that shit, Lou.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1174375,
+      "endMs": 1176458,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "don't fucking start",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1177713,
+      "endMs": 1180620,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Jesus Christ, you ever gonna swap out that shit bucket?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1177833,
+      "endMs": 1180500,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 2,
+      "label": "Jesus Christ, shit bucket",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1181130,
+      "endMs": 1182870,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "There's nothing wrong with that shit bucket.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1181250,
+      "endMs": 1182750,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "shit bucket",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1189625,
+      "endMs": 1190916,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "look so fucking poor",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1225546,
+      "endMs": 1227286,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "How the fuck should I know, huh?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1225666,
+      "endMs": 1227166,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "How the fuck should I know",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1227213,
+      "endMs": 1228870,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Why are you asking me all this shit?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1227333,
+      "endMs": 1228750,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "asking me all this shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1250666,
+      "endMs": 1252333,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "gun fucking misfired",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1262713,
+      "endMs": 1265703,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "- That lone ranger shit. - It's his M.O., man.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1262833,
+      "endMs": 1265583,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "lone ranger shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1282713,
+      "endMs": 1283786,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "we eat shit for, isn't it, Lou?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1282833,
+      "endMs": 1283666,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "we eat shit for",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1283713,
+      "endMs": 1284870,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "No one's eating shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1283833,
+      "endMs": 1284750,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "No one's eating shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1318708,
+      "endMs": 1319916,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "better be fucking right",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1500921,
+      "endMs": 1502453,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck omens.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1501041,
+      "endMs": 1502333,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck omens.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1553000,
+      "endMs": 1555041,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "crude language",
+      "severity": 1,
+      "label": "get laid",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1615583,
+      "endMs": 1617416,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "solicitation",
+      "severity": 3,
+      "label": "solicitation setup",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1632500,
+      "endMs": 1634000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sound cue",
+      "severity": 2,
+      "label": "clothes rustling",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1647000,
+      "endMs": 1650333,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "solicitation",
+      "severity": 2,
+      "label": "prostitute negotiation",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1965296,
+      "endMs": 1966620,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Maya] Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1965416,
+      "endMs": 1966500,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1968463,
+      "endMs": 1969703,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1968583,
+      "endMs": 1969583,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1977005,
+      "endMs": 1979245,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck, man, why'd you stop so suddenly?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1977125,
+      "endMs": 1979125,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck, man",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1988796,
+      "endMs": 1991786,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Um... Shit. I just, can I...",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1988916,
+      "endMs": 1991666,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2020958,
+      "endMs": 2024000,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fucking thousands",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2069338,
+      "endMs": 2072120,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "She's got a pair of twins. They're pieces of shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2069458,
+      "endMs": 2072000,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "pieces of shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2169588,
+      "endMs": 2172036,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Ah, damn it. And here I was brought up to believe",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2169708,
+      "endMs": 2171916,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "damn it",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2341296,
+      "endMs": 2342494,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Ormon] Get the fuck down!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2341416,
+      "endMs": 2342374,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Get the fuck down",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2345796,
+      "endMs": 2347578,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- [Ormon grunts] - What the fuck?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2345916,
+      "endMs": 2347458,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "What the fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2351583,
+      "endMs": 2352750,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking hands up",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2355291,
+      "endMs": 2356666,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking ground",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2359916,
+      "endMs": 2361208,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "in the fucking back",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2370083,
+      "endMs": 2371791,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "in the fucking back",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2371958,
+      "endMs": 2373124,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "in the fucking back",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2378166,
+      "endMs": 2379250,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking key",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2382083,
+      "endMs": 2382916,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking key",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2383083,
+      "endMs": 2384791,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "What fucking car",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2386255,
+      "endMs": 2387495,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Ormon] Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2386375,
+      "endMs": 2387375,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2390666,
+      "endMs": 2393416,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking key",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2393583,
+      "endMs": 2395750,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "fucking kill you",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2397291,
+      "endMs": 2398500,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuckin' over it",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2400083,
+      "endMs": 2401125,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "You're fuckin'",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2410291,
+      "endMs": 2412166,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking cabinets",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2412213,
+      "endMs": 2414328,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "What the fuck? What is the...",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2412333,
+      "endMs": 2414208,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "What the fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2418880,
+      "endMs": 2420495,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- [Ormon] Sit the fuck down! - [woman exclaims]",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2419000,
+      "endMs": 2420375,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Sit the fuck down",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2424416,
+      "endMs": 2426000,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking look at me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2437338,
+      "endMs": 2439453,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Get the fuck back on the ground!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2437458,
+      "endMs": 2439333,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fuck back on ground",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2439380,
+      "endMs": 2441036,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Hurry the fuck up!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2439500,
+      "endMs": 2440916,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Hurry the fuck up",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2445338,
+      "endMs": 2446995,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Get the fuck on top.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2445458,
+      "endMs": 2446875,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Get the fuck on top.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2452338,
+      "endMs": 2454078,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[grunts] Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2452458,
+      "endMs": 2453958,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "[grunts] Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2454125,
+      "endMs": 2455291,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "fucking door release",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2459963,
+      "endMs": 2462161,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Ormon] It's where? Where? Where the fuck?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2460083,
+      "endMs": 2462041,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Where the fuck?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2469630,
+      "endMs": 2471828,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- [door rattling] - Fuck! Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2469750,
+      "endMs": 2471708,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck! Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2472583,
+      "endMs": 2473750,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fucking... Fucking...",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2478208,
+      "endMs": 2479583,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking door",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2491041,
+      "endMs": 2492875,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fucking take care",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2546291,
+      "endMs": 2548958,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking clearance rates",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2885630,
+      "endMs": 2887036,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "[Angie] Bullshit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2885750,
+      "endMs": 2886916,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Bullshit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3040005,
+      "endMs": 3042078,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "One of 'em shit their pants.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3040125,
+      "endMs": 3041958,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Shit in his pants",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3044213,
+      "endMs": 3046453,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Shit in his pants.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3111708,
+      "endMs": 3113083,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3294250,
+      "endMs": 3296750,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "dialogue",
+      "severity": 3,
+      "label": "Step mom butt sex dot com",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3959208,
+      "endMs": 3960083,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "what you fucking gave him",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3962041,
+      "endMs": 3964458,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fucking tell me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3969750,
+      "endMs": 3970708,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "fucking garages",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3998380,
+      "endMs": 4000453,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck's sake, man.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3998500,
+      "endMs": 4000333,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck's sake",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4119463,
+      "endMs": 4121078,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4119583,
+      "endMs": 4120958,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4275880,
+      "endMs": 4276995,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Uh-huh. Who the fuck are you?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4276000,
+      "endMs": 4276875,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Who the fuck are you?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4325546,
+      "endMs": 4328620,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "I mean, you really think those guys give a fuck about you?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4325666,
+      "endMs": 4328500,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4339500,
+      "endMs": 4342000,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucked-up",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4546171,
+      "endMs": 4547995,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Oh, fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4546291,
+      "endMs": 4547875,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4584796,
+      "endMs": 4586786,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- Oh, fuck. - [tires screech]",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4656130,
+      "endMs": 4657370,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "[man] Asshole.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4656250,
+      "endMs": 4657250,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "Asshole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4687291,
+      "endMs": 4688249,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4691000,
+      "endMs": 4691915,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Fuckin'",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4694708,
+      "endMs": 4695624,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4696541,
+      "endMs": 4697457,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4697458,
+      "endMs": 4698874,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4701130,
+      "endMs": 4702285,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- Huh? - Fuck you.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4701250,
+      "endMs": 4702165,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4702166,
+      "endMs": 4703582,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4708880,
+      "endMs": 4710369,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Hey! Fuck. Hey!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4709000,
+      "endMs": 4710249,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4881755,
+      "endMs": 4883285,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4881875,
+      "endMs": 4883165,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4895666,
+      "endMs": 4897458,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking kid",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4939291,
+      "endMs": 4941124,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking gun",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4941125,
+      "endMs": 4943415,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking gun",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5047000,
+      "endMs": 5048749,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "Oh, my God",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5647005,
+      "endMs": 5648995,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Jesus Christ!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5647125,
+      "endMs": 5648875,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "Jesus Christ!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5809380,
+      "endMs": 5810869,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Ormon] Shut the fuck up.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5809500,
+      "endMs": 5810749,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Shut the fuck up",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5813750,
+      "endMs": 5814915,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "not fucking here for that",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5817088,
+      "endMs": 5819160,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Hey, stay the fuck still.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5817208,
+      "endMs": 5819040,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "stay the fuck still",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5822380,
+      "endMs": 5823577,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "[Ormon] I'm not fuckin' dumb, bitch.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5822500,
+      "endMs": 5823457,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "fuckin' dumb, bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5825041,
+      "endMs": 5826708,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Don't fucking...",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5827291,
+      "endMs": 5828249,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking give me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5833541,
+      "endMs": 5834540,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "what you fucking gave him",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5918921,
+      "endMs": 5920245,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5919041,
+      "endMs": 5920125,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6092541,
+      "endMs": 6094125,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "fucked up",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6149880,
+      "endMs": 6152077,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "And then bad shit happens.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6150000,
+      "endMs": 6151957,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "bad shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6156796,
+      "endMs": 6158620,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "[Maya] What kind of bad shit?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6156916,
+      "endMs": 6158500,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "bad shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6813755,
+      "endMs": 6815827,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- This is... - Shut the fuck up.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6813875,
+      "endMs": 6815707,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Shut the fuck up",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6828333,
+      "endMs": 6830707,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "these assholes",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7055505,
+      "endMs": 7056702,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "What the fuck do you think you're doing?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7064630,
+      "endMs": 7066660,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- On your knees right now! - Who the fuck are you?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7068005,
+      "endMs": 7069619,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "- Please don't hurt me. - [Monroe] Shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7111046,
+      "endMs": 7112202,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Oh, shit, I fucked up. I fucked up.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7118588,
+      "endMs": 7120661,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck, there it is! Fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7133463,
+      "endMs": 7134661,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Monroe] Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7206796,
+      "endMs": 7209036,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- What the fuck is happening? - Hey, shut up.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7208963,
+      "endMs": 7211036,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "- [Monroe] Shit. Jesus Christ! - Shut up!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7210963,
+      "endMs": 7213577,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- Fuck, man. - Stop fucking talking.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7231630,
+      "endMs": 7233536,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "And for what? For this fucking crooked prick?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7258130,
+      "endMs": 7260452,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[whispers] Fuck. Fuck you.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7267921,
+      "endMs": 7269453,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Oh, fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7276505,
+      "endMs": 7278244,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- Put the gun down! - [Ormon] Who the fuck is he?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7283005,
+      "endMs": 7284285,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- look at me, all right? - [Davis] Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7309713,
+      "endMs": 7312453,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Ormon] Fuck you! Fuck you!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7317588,
+      "endMs": 7318995,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "[Ormon] Fucking piece of shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7320505,
+      "endMs": 7323245,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck you. [spits] Fuck you.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7367255,
+      "endMs": 7368577,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "- Fuck you! - [gunshot]",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7370380,
+      "endMs": 7371703,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "[Monroe] Oh, shit!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7372380,
+      "endMs": 7374410,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Holy fuck!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7406296,
+      "endMs": 7407536,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Davis] Oh, fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7411046,
+      "endMs": 7412286,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7489505,
+      "endMs": 7492203,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "[Monroe] Oh, shit. Oh, my God.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7513338,
+      "endMs": 7515160,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "The fuck I will.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7528755,
+      "endMs": 7531161,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "[Adrienne] What the fuck is the matter with you?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7531630,
+      "endMs": 7533536,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "The fuck is the matter with you?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7536755,
+      "endMs": 7537995,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck.",
+      "provenance": {
+        "source": "llm"
+      }
+    }
+  ],
+  "meta": {
+    "label": "Auto-generated",
+    "description": "AI-generated filter (profanity, sexNudity). 177 entries.",
+    "counts": {
+      "mute": 0,
+      "skip": 177
+    }
+  },
+  "exportNotes": {
+    "appFilterId": "cmq9ngesv0003ijn15q8by27b",
+    "appVersion": 1,
+    "appSource": "ai-generated",
+    "isVerified": false,
+    "exportedAtUtc": "2026-12-11T18:08:58.624Z",
+    "generator": "plg060-export-filters.mjs",
+    "jellyfinMatchedName": "Crime 101",
+    "jellyfinTmdbMatched": true,
+    "entryWarnings": []
+  }
+}

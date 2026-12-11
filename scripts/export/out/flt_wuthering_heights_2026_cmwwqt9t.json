@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "filterId": "flt_wuthering_heights_2026_cmwwqt9t",
+  "revisionId": null,
+  "revision": 1,
+  "work": {
+    "tmdbId": 1316092,
+    "imdbId": "tt32897959",
+    "title": "“Wuthering Heights”",
+    "year": 2026,
+    "mediaType": "movie"
+  },
+  "edition": {
+    "name": "theatrical",
+    "runtimeMs": 8169301,
+    "frameRate": 23.976025,
+    "audioLanguage": "eng",
+    "subtitleLanguages": [
+      "eng"
+    ],
+    "runtimeSource": "jellyfin-RunTimeTicks",
+    "jellyfinItemId": "290fed73cf9bb53cb387da3ed40523a2"
+  },
+  "coverage": {
+    "language": "complete",
+    "sexNudity": "complete",
+    "violence": "complete",
+    "substances": "notAnalyzed",
+    "misc": "complete"
+  },
+  "entries": [
+    {
+      "startMs": 71399,
+      "endMs": 72600,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "erection",
+      "severity": 3,
+      "label": "He's got a stiffy",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 72736,
+      "endMs": 75202,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 1,
+      "label": "You dirty boys",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 93692,
+      "endMs": 95952,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 288219,
+      "endMs": 290345,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "fucking horse",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 334498,
+      "endMs": 337230,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "vulgar",
+      "severity": 2,
+      "label": "pissed up the wall",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 359390,
+      "endMs": 363886,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild profanity",
+      "severity": 2,
+      "label": "little sod",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 532662,
+      "endMs": 535496,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "slur",
+      "severity": 3,
+      "label": "Bastards",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1321779,
+      "endMs": 1323612,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Arsehole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1330137,
+      "endMs": 1331575,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fuck off, you silly woman.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1330257,
+      "endMs": 1331455,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Fuck off",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2225562,
+      "endMs": 2229144,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Ooh, fucking hell.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2225682,
+      "endMs": 2229024,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "fucking hell",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2232327,
+      "endMs": 2234056,
+      "recommendedAction": "mute",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 2,
+      "label": "I'll break your teeth",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2470062,
+      "endMs": 2471992,
+      "recommendedAction": "mute",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 2,
+      "label": "you will kill me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2580177,
+      "endMs": 2582945,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "Ingrate! Slattern!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6045680,
+      "endMs": 6046951,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "You bitch.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6045800,
+      "endMs": 6046831,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6065727,
+      "endMs": 6068857,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 3,
+      "label": "I'll kill him threat",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6068993,
+      "endMs": 6071186,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 3,
+      "label": "I'll crush his ribs",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6071322,
+      "endMs": 6072930,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 4,
+      "label": "I'll tear his heart out",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6074226,
+      "endMs": 6076061,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 4,
+      "label": "I'll slit his throat",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6076197,
+      "endMs": 6078428,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "fucking",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6109196,
+      "endMs": 6110293,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 3,
+      "label": "would you really kill him",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6114703,
+      "endMs": 6118943,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "threat",
+      "severity": 4,
+      "label": "I'll break his neck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6255112,
+      "endMs": 6256575,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "would you like me to show you",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6289012,
+      "endMs": 6290950,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "do you want me to stop",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6315269,
+      "endMs": 6316833,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "do you want me to stop",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6344001,
+      "endMs": 6345202,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "do you want me to stop",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6354341,
+      "endMs": 6356213,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "suggestiveDialogue",
+      "severity": 2,
+      "label": "do you want me to stop",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6383876,
+      "endMs": 6386001,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mildInsult",
+      "severity": 1,
+      "label": "filthy creature",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7127882,
+      "endMs": 7130480,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "verbalAbuse",
+      "severity": 2,
+      "label": "Stop it. Stop it",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7136589,
+      "endMs": 7139129,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "wicked creature",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7146104,
+      "endMs": 7149805,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "revolting",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7181304,
+      "endMs": 7184141,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "devil",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7196215,
+      "endMs": 7197548,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "accusation",
+      "severity": 3,
+      "label": "you are a torturer",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7335619,
+      "endMs": 7337592,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "deathThreat",
+      "severity": 4,
+      "label": "you would kill me",
+      "provenance": {
+        "source": "llm"
+      }
+    }
+  ],
+  "meta": {
+    "label": "Auto-generated",
+    "description": "AI+vision filter (profanity, violence, sexNudity). 36 entries; vision confirmed=13 dropped=19 unverified=1.",
+    "counts": {
+      "mute": 22,
+      "skip": 14
+    }
+  },
+  "exportNotes": {
+    "appFilterId": "cmwwqt9t70001o46rv39h4ath",
+    "appVersion": 1,
+    "appSource": "ai-generated",
+    "isVerified": false,
+    "exportedAtUtc": "2026-12-11T18:08:58.765Z",
+    "generator": "plg060-export-filters.mjs",
+    "jellyfinMatchedName": "\"Wuthering Heights\"",
+    "jellyfinTmdbMatched": true,
+    "entryWarnings": []
+  }
+}

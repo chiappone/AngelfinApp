@@ -1,0 +1,1048 @@
+{
+  "schemaVersion": 1,
+  "filterId": "flt_f1_2025_cmqmww6u",
+  "revisionId": null,
+  "revision": 1,
+  "work": {
+    "tmdbId": 911430,
+    "imdbId": "tt16311594",
+    "title": "F1",
+    "year": 2025,
+    "mediaType": "movie"
+  },
+  "edition": {
+    "name": "theatrical",
+    "runtimeMs": 9318336,
+    "frameRate": 23.976025,
+    "audioLanguage": "eng",
+    "subtitleLanguages": [
+      "eng"
+    ],
+    "runtimeSource": "jellyfin-RunTimeTicks",
+    "jellyfinItemId": "46d2827b9d59e51c16e25d6fae472482"
+  },
+  "coverage": {
+    "language": "complete",
+    "sexNudity": "notAnalyzed",
+    "violence": "notAnalyzed",
+    "substances": "notAnalyzed",
+    "misc": "complete"
+  },
+  "entries": [
+    {
+      "startMs": 97319,
+      "endMs": 101679,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "bitching",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 130039,
+      "endMs": 132318,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "It's all gone to shit, Sonny.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 130159,
+      "endMs": 132198,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "gone to shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 233840,
+      "endMs": 235719,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "Sweet baby Jesus",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 298360,
+      "endMs": 299959,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Goddamn!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 298480,
+      "endMs": 299839,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Goddamn!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 302240,
+      "endMs": 305398,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "When you get back in that car, you need to do the same goddamn thing.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 302360,
+      "endMs": 305278,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "goddamn thing",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 340480,
+      "endMs": 344079,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "Screw you!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 479920,
+      "endMs": 482398,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "- Come here, you son of a bitch. - (laughs)",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 480040,
+      "endMs": 482278,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "son of a bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 482279,
+      "endMs": 483318,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "Oh, God.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 521639,
+      "endMs": 523878,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "car was a shitbox",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 607679,
+      "endMs": 609038,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "\"Shitbox\" is being kind",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 825360,
+      "endMs": 826679,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Damn!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1049919,
+      "endMs": 1051678,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "(Kaspar) Who is that asshole?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1050039,
+      "endMs": 1051558,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "asshole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1287320,
+      "endMs": 1288759,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Oh, shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1287440,
+      "endMs": 1288639,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1351880,
+      "endMs": 1354478,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Nope. Shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1352000,
+      "endMs": 1354358,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "Shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1417479,
+      "endMs": 1418959,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Ah, shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1417599,
+      "endMs": 1418839,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1509159,
+      "endMs": 1512079,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Yeah? Hey, take a picture, post that shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1509279,
+      "endMs": 1511959,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "post that shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1511840,
+      "endMs": 1513638,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Send it to me, I'll post that shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1511960,
+      "endMs": 1513518,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "post that shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1514840,
+      "endMs": 1516678,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Don't you dare post that shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1514960,
+      "endMs": 1516558,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "post that shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1567359,
+      "endMs": 1569039,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "arsehole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2244079,
+      "endMs": 2246759,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Cheeky shit. It's on purpose.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2244199,
+      "endMs": 2246639,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Cheeky shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2370919,
+      "endMs": 2372198,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Damn.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2371039,
+      "endMs": 2372078,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "Damn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2569159,
+      "endMs": 2571718,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "bloody",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2623240,
+      "endMs": 2625079,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "You swan into our garage like some entitled prick.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2623360,
+      "endMs": 2624959,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "prick",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2624840,
+      "endMs": 2626879,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "- \"Swan\"? - Calling us piss poor...",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2624960,
+      "endMs": 2626759,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "piss poor",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2630280,
+      "endMs": 2632959,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "arsehole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2632960,
+      "endMs": 2634639,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "assholes",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2654360,
+      "endMs": 2656838,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "What the hell are you smiling about, man?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2654480,
+      "endMs": 2656718,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "hell",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2683240,
+      "endMs": 2684440,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Hell of a race, huh?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2727840,
+      "endMs": 2730799,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "shitty",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2775320,
+      "endMs": 2777120,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "The board is up my ass",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2775440,
+      "endMs": 2777000,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "up my ass",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2797519,
+      "endMs": 2798999,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "takes balls",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2946599,
+      "endMs": 2948638,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "at times, straight-up bullshit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2946719,
+      "endMs": 2948518,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "straight-up bullshit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3032280,
+      "endMs": 3038798,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "you see this rough-and-tumble, old school, no bullshit cowboy.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3056000,
+      "endMs": 3060480,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "extremely fucking urgent",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3313439,
+      "endMs": 3315759,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "First goddamn turn. A ruined race.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3316439,
+      "endMs": 3319120,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "(Sonny) Oh, shit, shit, shit. Ah, shit.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3336999,
+      "endMs": 3340319,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "It's not his call. Tell him A, as in \"asshole.\"",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3342399,
+      "endMs": 3344120,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "(Sonny) Softs, goddamn it.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3549160,
+      "endMs": 3552159,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "(Joshua) Last? No shit. I will be.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3645800,
+      "endMs": 3648239,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Hey, yeah. Fuck you. (laughs)",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3645920,
+      "endMs": 3648119,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Fuck you",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3728479,
+      "endMs": 3730238,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "What the hell? I'll take that.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4164279,
+      "endMs": 4166759,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "- Damn, he's good. - Verstappen's trying to get past.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4164399,
+      "endMs": 4166639,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "Damn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4231520,
+      "endMs": 4232840,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Damn it.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4231640,
+      "endMs": 4232720,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "Damn it",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4497640,
+      "endMs": 4499479,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Joshua says you're an asshole.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4503199,
+      "endMs": 4505800,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "I think you're a dangerous asshole.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4648840,
+      "endMs": 4651040,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 5,
+      "label": "Fine. Fuck 'em.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5049520,
+      "endMs": 5051959,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "You pull that shit again, I will knock your teeth out.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5084199,
+      "endMs": 5087799,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "- Thanks, coach. (laughs) - Get your shit together!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5646999,
+      "endMs": 5648799,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "- That bastard. - Yeah.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5887159,
+      "endMs": 5888558,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "A shit box!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5976079,
+      "endMs": 5978919,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "- Oi, what the hell? - I don't know!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6146119,
+      "endMs": 6149120,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "And don't think there's some bullshit loophole to get you out of this.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6675640,
+      "endMs": 6677478,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Well, that's my bullshit loophole.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6847760,
+      "endMs": 6850199,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Excuse me. What the hell?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6889800,
+      "endMs": 6891319,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Bloody hell.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 6892880,
+      "endMs": 6894319,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Bloody hell!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7047760,
+      "endMs": 7049199,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Damn.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7640560,
+      "endMs": 7641839,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Goddamn it. Now?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 7718600,
+      "endMs": 7721319,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "- Cheeky bastard. - (Sonny) That's it. Stay with me.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 8024960,
+      "endMs": 8028800,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "Oh, my God.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 8248279,
+      "endMs": 8251278,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Kate, you built a hell of a car.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 8248399,
+      "endMs": 8251158,
+      "recommendedAction": "skip",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "hell",
+      "provenance": {
+        "source": "llm"
+      }
+    }
+  ],
+  "meta": {
+    "label": "Auto-generated",
+    "description": "AI-generated filter (profanity, sexNudity). 83 entries.",
+    "counts": {
+      "mute": 0,
+      "skip": 83
+    }
+  },
+  "exportNotes": {
+    "appFilterId": "cmqmww6uu0002ij64ae5brlbq",
+    "appVersion": 1,
+    "appSource": "ai-generated",
+    "isVerified": false,
+    "exportedAtUtc": "2026-12-11T18:08:58.682Z",
+    "generator": "plg060-export-filters.mjs",
+    "jellyfinMatchedName": "F1: The Movie",
+    "jellyfinTmdbMatched": true,
+    "entryWarnings": []
+  }
+}

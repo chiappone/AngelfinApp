@@ -1,0 +1,1502 @@
+{
+  "schemaVersion": 1,
+  "filterId": "flt_10_things_i_hate_about_you_1999_cmwzmv9h",
+  "revisionId": null,
+  "revision": 1,
+  "work": {
+    "tmdbId": 4951,
+    "imdbId": "tt0147800",
+    "title": "10 Things I Hate About You",
+    "year": 1999,
+    "mediaType": "movie"
+  },
+  "edition": {
+    "name": "theatrical",
+    "runtimeMs": 5858034,
+    "frameRate": 59.94006,
+    "audioLanguage": "eng",
+    "subtitleLanguages": [],
+    "runtimeSource": "jellyfin-RunTimeTicks",
+    "jellyfinItemId": "1a73295616a4b38f754a3eca01188008"
+  },
+  "coverage": {
+    "language": "complete",
+    "sexNudity": "complete",
+    "violence": "complete",
+    "substances": "notAnalyzed",
+    "misc": "complete"
+  },
+  "entries": [
+    {
+      "startMs": 123000,
+      "endMs": 133000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "computer screen with explicit text (v0.70)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 150780,
+      "endMs": 154148,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Same little ass-wipe shit-for-brains everywhere.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 150900,
+      "endMs": 154028,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "ass-wipe shit-for-brains",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 179137,
+      "endMs": 182724,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "innuendo",
+      "severity": 2,
+      "label": "Should I hit the lights?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 244452,
+      "endMs": 246371,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Eat me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 250541,
+      "endMs": 253002,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "name-calling",
+      "severity": 2,
+      "label": "butthead",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 374879,
+      "endMs": 377246,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "I guess in this society, being male and an asshole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 374999,
+      "endMs": 377126,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "being male and an asshole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 395395,
+      "endMs": 397647,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "crude",
+      "severity": 2,
+      "label": "take her Midol",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 401239,
+      "endMs": 402855,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Someday you're gonna get bitch-slapped,",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 401359,
+      "endMs": 402735,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "bitch-slapped",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 506381,
+      "endMs": 509634,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "crude",
+      "severity": 2,
+      "label": "kicked himself in the balls",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 524821,
+      "endMs": 527939,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "\"Heinous bitch\" is the term used most often.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 524941,
+      "endMs": 527819,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "heinous bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 576034,
+      "endMs": 578494,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "jerk off",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 692150,
+      "endMs": 695111,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "crude",
+      "severity": 2,
+      "label": "sphincter",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 724349,
+      "endMs": 727185,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "crude",
+      "severity": 1,
+      "label": "my balls",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 937729,
+      "endMs": 939731,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "slur",
+      "severity": 4,
+      "label": "retard",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 944110,
+      "endMs": 947030,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "vulgar",
+      "severity": 2,
+      "label": "Eat Me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 947905,
+      "endMs": 949365,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "vulgar",
+      "severity": 1,
+      "label": "you suck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 949449,
+      "endMs": 951034,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "vulgar",
+      "severity": 1,
+      "label": "you suck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1040962,
+      "endMs": 1043079,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Plus, she's a bitch.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1041082,
+      "endMs": 1042959,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 3,
+      "label": "bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1064402,
+      "endMs": 1067937,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "-And you'd do that for me? -Hell, yes!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1064522,
+      "endMs": 1067817,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Hell, yes!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1132590,
+      "endMs": 1136427,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude",
+      "severity": 2,
+      "label": "at least he's horny",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1309397,
+      "endMs": 1312140,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "I have a dick on my face, don't I?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1309517,
+      "endMs": 1312020,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "a dick on my face",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1365448,
+      "endMs": 1368159,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild language",
+      "severity": 1,
+      "label": "dad's whacked out",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1417417,
+      "endMs": 1421170,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 1,
+      "label": "Trailer Park",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1465256,
+      "endMs": 1468384,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexual innuendo",
+      "severity": 2,
+      "label": "places you've never been",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1470803,
+      "endMs": 1473473,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "screw boy",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1485109,
+      "endMs": 1486110,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild language",
+      "severity": 2,
+      "label": "We are screwed",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1488279,
+      "endMs": 1491282,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild language",
+      "severity": 2,
+      "label": "We're screwed!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1498000,
+      "endMs": 1508000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "nudity",
+      "severity": 3,
+      "label": "girl partially undressed in bedroom (v0.30)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 1588212,
+      "endMs": 1591007,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude_reference",
+      "severity": 2,
+      "label": "thought about me naked",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1593718,
+      "endMs": 1596387,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexual_reference",
+      "severity": 2,
+      "label": "I want you, I need you",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1605944,
+      "endMs": 1608311,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "What is it, asshole day?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1606064,
+      "endMs": 1608191,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "asshole",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1621668,
+      "endMs": 1623493,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "You bitch!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1621788,
+      "endMs": 1623373,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1683141,
+      "endMs": 1685101,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 1,
+      "label": "completely psycho",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1699370,
+      "endMs": 1702989,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Watching that bitch violate my car doesn't count as a date.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1699490,
+      "endMs": 1702869,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 2,
+      "label": "bitch violate my car",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1702994,
+      "endMs": 1705913,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexual_reference",
+      "severity": 2,
+      "label": "if you don't get any",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1706789,
+      "endMs": 1708291,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexual_reference",
+      "severity": 2,
+      "label": "So get some",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1769602,
+      "endMs": 1771688,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude_reference",
+      "severity": 3,
+      "label": "beer-flavored nipples",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1780113,
+      "endMs": 1782365,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude_reference",
+      "severity": 3,
+      "label": "plow whoever he wants",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1782448,
+      "endMs": 1784742,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude_reference",
+      "severity": 3,
+      "label": "no plowing",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1799465,
+      "endMs": 1801259,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexual_innuendo",
+      "severity": 2,
+      "label": "tame the wild beast",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1883555,
+      "endMs": 1886255,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Damn. I was going for thoughtful.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1883675,
+      "endMs": 1886135,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity_mild",
+      "severity": 1,
+      "label": "Damn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1984817,
+      "endMs": 1987028,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "lingerie",
+      "severity": 2,
+      "label": "Black panties!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1989405,
+      "endMs": 1991616,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexualReference",
+      "severity": 2,
+      "label": "wants to have sex",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 1994160,
+      "endMs": 1997121,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "lingerie",
+      "severity": 2,
+      "label": "buy black lingerie",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2152277,
+      "endMs": 2154904,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "lingerie",
+      "severity": 1,
+      "label": "black underwear",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2287412,
+      "endMs": 2290456,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexualReference",
+      "severity": 2,
+      "label": "look so sexy",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2337003,
+      "endMs": 2339130,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexualReference",
+      "severity": 2,
+      "label": "known as an orgy",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2341513,
+      "endMs": 2343713,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "And hell is just a sauna.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2341633,
+      "endMs": 2343593,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "hell is just a sauna",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2360735,
+      "endMs": 2362111,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexualReference",
+      "severity": 2,
+      "label": "rub up against each other",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2417041,
+      "endMs": 2419335,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexualReference",
+      "severity": 1,
+      "label": "kissing a boy",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2434183,
+      "endMs": 2436060,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "Oh, God",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2446195,
+      "endMs": 2448114,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crudeReference",
+      "severity": 3,
+      "label": "knocked up your sister",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2687061,
+      "endMs": 2689856,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "bite me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2774816,
+      "endMs": 2777986,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "underwear modeling",
+      "severity": 1,
+      "label": "underwear bathing suit photos",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 2813000,
+      "endMs": 2848000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple embracing on sofa (v0.75)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 3065778,
+      "endMs": 3068062,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "-Damn. -That's a shame.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3074412,
+      "endMs": 3075778,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Bitch.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3074532,
+      "endMs": 3075658,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3141437,
+      "endMs": 3145598,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "So what's up with your dad? Is he... Is he a pain in the ass?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3141557,
+      "endMs": 3145478,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild_profanity",
+      "severity": 2,
+      "label": "pain in the ass",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3321738,
+      "endMs": 3324907,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "suggestion",
+      "severity": 2,
+      "label": "table dance",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3325997,
+      "endMs": 3328656,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "All right, not that I give a damn, but how was everybody's weekend?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3326117,
+      "endMs": 3328536,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild_profanity",
+      "severity": 1,
+      "label": "give a damn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3331920,
+      "endMs": 3334245,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Unless she kicked the crap out of your dumb butt,",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3332040,
+      "endMs": 3334125,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild_profanity",
+      "severity": 2,
+      "label": "crap out of your dumb butt",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3356694,
+      "endMs": 3359479,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "but he knows his shit, so we can overlook that.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3356814,
+      "endMs": 3359359,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "knows his shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3532490,
+      "endMs": 3535868,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude_suggestion",
+      "severity": 3,
+      "label": "dexter with a boner",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3719427,
+      "endMs": 3721763,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude_suggestion",
+      "severity": 2,
+      "label": "panties in a twist",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3721846,
+      "endMs": 3725099,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude_suggestion",
+      "severity": 2,
+      "label": "effect on my panties",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3742075,
+      "endMs": 3744202,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "mild_profanity",
+      "severity": 2,
+      "label": "she's still pissed",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3746292,
+      "endMs": 3750453,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Hey! Don't say shit like that to me. People can hear you.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3746412,
+      "endMs": 3750333,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "don't say shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3759472,
+      "endMs": 3762507,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Listen, don't say shit like that to him.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3759592,
+      "endMs": 3762387,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "don't say shit",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 3985276,
+      "endMs": 3987904,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "blasphemy",
+      "severity": 1,
+      "label": "Oh, my God",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4123000,
+      "endMs": 4138000,
+      "recommendedAction": "skip",
+      "category": "violence",
+      "subcategory": "violence",
+      "severity": 4,
+      "label": "[VISION v0.99] man's shirt splattered with blood",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 4226017,
+      "endMs": 4228269,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "balls",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4228686,
+      "endMs": 4231147,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "harassment",
+      "severity": 3,
+      "label": "tried to grope me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4243701,
+      "endMs": 4246788,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "adult content",
+      "severity": 2,
+      "label": "porn career",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4273231,
+      "endMs": 4274691,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "romantic",
+      "severity": 1,
+      "label": "sexy",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4351651,
+      "endMs": 4354128,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "I don't know. Maybe it is up your ass?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4351771,
+      "endMs": 4354008,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "up your ass",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4468014,
+      "endMs": 4471299,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "What's normal? Those damn Dawson's River kids,",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4468134,
+      "endMs": 4471179,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "damn",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4590798,
+      "endMs": 4593259,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 1,
+      "label": "pissed",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4612242,
+      "endMs": 4616152,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "the cheerleading squad would find out how tiny his dick is.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4612362,
+      "endMs": 4616032,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "vulgar sexual reference",
+      "severity": 3,
+      "label": "tiny his dick",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 4973000,
+      "endMs": 4983000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "couple kissing in crowd (v0.40)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 5067155,
+      "endMs": 5071232,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 3,
+      "label": "Hey. What's Bianca doing here with that cheese dick?",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5067275,
+      "endMs": 5071112,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 1,
+      "label": "cheese dick",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5093598,
+      "endMs": 5095882,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "The shit hath hitteth",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5093718,
+      "endMs": 5095762,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "The shit hath hitteth",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5111282,
+      "endMs": 5114108,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "You and that little bitch.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5111402,
+      "endMs": 5113988,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "derogatory",
+      "severity": 3,
+      "label": "You and that little bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5120411,
+      "endMs": 5122538,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "insult",
+      "severity": 1,
+      "label": "Get up, you little punk",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5127549,
+      "endMs": 5131000,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Shit, Bianca! I'm shooting a nose spray ad tomorrow!",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5127669,
+      "endMs": 5130880,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Shit, Bianca",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5167166,
+      "endMs": 5169794,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "sexual reference",
+      "severity": 2,
+      "label": "bonus for sleeping with me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5269602,
+      "endMs": 5273273,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "crude reference",
+      "severity": 2,
+      "label": "full of sperm",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5285874,
+      "endMs": 5289075,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "The part where Bianca beat the hell out of some guy.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5484948,
+      "endMs": 5488691,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "Some asshole paid me to take out this really great girl.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5485068,
+      "endMs": 5488571,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "Some asshole paid me",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5502335,
+      "endMs": 5505463,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "explicit mention",
+      "severity": 3,
+      "label": "who'll flash someone",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5533000,
+      "endMs": 5543000,
+      "recommendedAction": "skip",
+      "category": "sexNudity",
+      "subcategory": "sexual",
+      "severity": 3,
+      "label": "passionate embrace near car (v0.80)",
+      "provenance": {
+        "source": "sweep"
+      }
+    },
+    {
+      "startMs": 5707957,
+      "endMs": 5710627,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 2,
+      "label": "You suck",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5770942,
+      "endMs": 5773434,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "profanity",
+      "severity": 4,
+      "label": "You and that little bitch.",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5771062,
+      "endMs": 5773314,
+      "recommendedAction": "mute",
+      "category": "language",
+      "subcategory": "derogatory",
+      "severity": 3,
+      "label": "You and that little bitch",
+      "provenance": {
+        "source": "llm"
+      }
+    },
+    {
+      "startMs": 5812478,
+      "endMs": 5815315,
+      "recommendedAction": "mute",
+      "category": "sexNudity",
+      "subcategory": "condom reference",
+      "severity": 2,
+      "label": "get a prophylactic",
+      "provenance": {
+        "source": "llm"
+      }
+    }
+  ],
+  "meta": {
+    "label": "Auto-generated",
+    "description": "AI-generated filter (profanity, sexNudity). 121 entries.",
+    "counts": {
+      "mute": 115,
+      "skip": 6
+    }
+  },
+  "exportNotes": {
+    "appFilterId": "cmwzmv9h40002nr01dblpyka7",
+    "appVersion": 1,
+    "appSource": "ai-generated",
+    "isVerified": false,
+    "exportedAtUtc": "2026-12-11T18:08:58.804Z",
+    "generator": "plg060-export-filters.mjs",
+    "jellyfinMatchedName": "10 Things I Hate About You",
+    "jellyfinTmdbMatched": true,
+    "entryWarnings": []
+  }
+}
